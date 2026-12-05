@@ -46,7 +46,7 @@ GSoC contributors, mentors, and project slot requests:
 
   * The number of slots will determine which ranked proposals are automatically selected. If your org asks for 7 slots but is given 5, ranked proposals #1-#5 will automatically be selected as your org's GSoC contributor projects.
 
-* The application process is a great initial test of the GSoC contributor's dedication and skills, so don't offer too much help during it. Feedback is good but if you have to hand hold them now, it will be worse during the program. Do not base your decisions solely on the proposal. Orgs should heavily weigh the interactions with the community when selecting their GSoC contributors. Especially with more developers using AI to write proposals, a wonderful proposal can proove meaningless if the person can't even do a pull request.
+* The application process is a great initial test of the GSoC contributor's dedication and skills, so don't offer too much help during it. Feedback is good but if you have to hand hold them now, it will be worse during the program. Do not base your decisions solely on the proposal. Orgs should heavily weigh the interactions with the community when selecting their GSoC contributors. Especially with more developers using AI to write proposals, a wonderful proposal can prove meaningless if the person can't even do a pull request.
 
 * Use code tests and personal conversation to help select GSoC contributors. The applicant with the best proposal might not be the applicant who can produce the best code.
 
@@ -60,7 +60,7 @@ Coding, community, and communication:
 
 * Communicate often and be sure to talk with your GSoC contributor about their roadblocks/delays. You may wish to extend the evaluation deadlines for your contributor by a few weeks if the contributor is behind schedule but putting in the effort. But remember - extensions must occur before the GSoC contributor's midterm evaluation or final submission period begins.
 
-* It's okay to fail a GSoC contributor. If a GSoC contributor doesn't communicate, or they disappear for days/weeks on end, they write poor code and haven't shown signs of improvement or they aren't engaged in the community they should be failed.
+* It's okay to fail a GSoC contributor. If a GSoC contributor doesn't communicate, or they disappear for days/weeks on end, they write poor code and haven't shown signs of improvement or they aren't engaged in the community they should be failed. Failure to actively participate in your community should result in a fail. A big part of GSoC is the community aspect, GSoC is not a code for hire program, contributors who try to treat it as such are wasting your time and the opportunity to be mentored by your awesome mentors, they should be failed.
 
 * Make all communication public. If it didn't happen in public, it didn't happen.
 
