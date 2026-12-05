@@ -30,6 +30,8 @@ Here are some specific scenarios to watch out for:
 
 **Wrong Priorities**: The GSoC contributor passes the mid-term and then goes on an unscheduled holiday for two weeks or starts a part-time job and the quality or quantity of work is seriously affected. You discuss this with them immediately and they promise to reprioritize, but the work is not produced. **Fail.**
 
+**Violates you Org Policies**: Each org should have their own AI policy and some sort of a code of conduct that they point GSoC contributors to early on during the application process. Violation of these can mean immediate removal from the program depending on the severity. In many cases a mentor or org admin will give the GSoC contributor a warning but a second offense means removal. These decisions are up to the org to decide. Google Admins will remove a GSoC contributor at the Org Admin's request.
+
 Depending on your personality type, some of these might seem harsh. You might also shoulder some of the blame because you think that if you had been a better mentor, more on top of the situation, it would have been avoided. But even if you are partly to blame, so is the GSoC contributor. And it is up to the GSoC contributor to perform when expectations are communicated and agreed upon.
 
 **Pro Tip**: In the event your GSoC contributor's boat is sinking, all mentors are equipped with emergency rocket-propelled jet skis.
