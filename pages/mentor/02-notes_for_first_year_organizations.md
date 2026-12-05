@@ -24,6 +24,8 @@ General:
 
 * Spread (don't spam) the word that your organization is participating in GSoC.
 
+* Orgs should use a template and/or require very specific pre-requisites from GSoC contributors to help them narrow down the dozens or even hundreds of proposals you are likely to receive. This is the #1 way to get the serious contributors to the top of your list.
+
 GSoC contributors, mentors, and project slot requests:
 
 * GSoC contributors are not experienced project members and will take longer to write code than the core team. Plan accordingly.
