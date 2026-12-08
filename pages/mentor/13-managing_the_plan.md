@@ -12,7 +12,7 @@ The GSoC contributor and organization application process to GSoC helps all part
 
 The GSoC application process assists in developing a good preliminary outline of a strategic plan for the GSoC contributor's accepted project. To increase the probability of program success you should spend time with your GSoC contributor, and your development community, refining the plan developed in the application period. This can be done during the community bonding period.
 
-Please note that even though you and your GSoC contributor can decide to change the project from what was originally proposed, **both** of you need to agree on the change. It is important to make sure that the GSoC contributor has the appropriate background knowledge for the new changes. GSoC contributors will be able to edit their project title and abstract until the coding officially begins.
+Please note that even though you and your GSoC contributor can decide to change the project from what was originally proposed, **both** of you need to agree on the change. It is important to make sure that the GSoC contributor has the appropriate background knowledge for the new changes. GSoC contributors will be able to edit their project title and abstract until the coding officially begins. And new in 2027, Org Admins can also change the proposal title (requested to help them sort proposals, especially helpful for umbrella orgs).
 
 A good strategic plan includes:
 
