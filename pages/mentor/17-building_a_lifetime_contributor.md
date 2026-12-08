@@ -6,7 +6,9 @@ permalink: mentor/building-a-lifetime-contributor.html
 sidebar: mentor_sidebar
 ---
 
-The work of transforming your GSoC contributors into lifetime contributors begins on the first day. Actually, it begins even earlier with the preparation of your development community for GSoC contributor participation and inclusion. In as many ways as possible, you should aim to make the GSoC contributors full members of their community by the end of the program. Actively encourage GSoC contributors to attend community meetings and retreats. Highlight their work within your community. Part of being a mentor is being a cheerleader.
+The work of transforming your GSoC contributors into lifetime contributors begins on the first day. Actually, it begins even earlier with the preparation of your development community for GSoC contributor participation and inclusion. In as many ways as possible, you should aim to make the GSoC contributors full members of their community by the end of the program. Actively encourage GSoC contributors to attend community meetings and retreats. Highlight their work within your community. Part of being a mentor is being a cheerleader. 
+
+Having a GSoC contributor become a maintainer or a mentor in your community is the ultimate goal of GSoC.
 
 **Say "thank you" often**: People like to be thanked for their contributions--publicly and privately. Creating an environment of appreciation makes GSoC contributors want to keep contributing.
 
@@ -26,4 +28,4 @@ The work of transforming your GSoC contributors into lifetime contributors begin
 
 Communicate early and communicate often! Try sending periodic emails to check in, pass on an interesting link or share a photo. Social networks can be useful for maintaining contact without a lot of overhead. Examples include: Identi.ca, Flickr, and GitHub. Use what works for you, and don't feel pressured to get involved with a social network.  The telephone is also a valuable resource; studies of open source communications have shown that VOIP technology is used with surprising frequency in open source projects, and it is a very personal and friendly form of communication.
 
-**Don't Be That Person**: Be socially and culturally sensitive. If you and your GSoC contributor don't share the same cultural background, ask respectful questions so you get to know about the similarities and differences a bit more. Also, make sure to maintain appropriate boundaries in your communications. For example, a student calling in the middle of the night to ask for relationship advice is not a pleasant situation for anyone; leave those conversations for their friends.
+**Don't Be That Person**: Be socially and culturally sensitive. If you and your GSoC contributor don't share the same cultural background, ask respectful questions so you get to know about the similarities and differences a bit more. Also, make sure to maintain appropriate boundaries in your communications. For example, a GSoC contributor calling in the middle of the night to ask for relationship advice is not a pleasant situation for anyone; leave those conversations for their friends.
