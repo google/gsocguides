@@ -18,6 +18,7 @@ Here are some of the goals of this period:
 * Ensure that GSoC contributors have a development environment set up. This includes getting set up with the project version control system and reading up on necessary documentation.
 * Further refine the strategic plan for project completion. Be sure to have solid requirements for both phases particularly the end of the first phase so there is no confusion between your expectations and the GSoC contributor's. Other milestones for the final phase can be adjusted by discussing with the GSoC contributor as needed.
 * This is a time for the GSoC contributor to get required forms filled out, such as the tax forms required by Google, any contributor license agreements, and any paperwork that your project requires.
+* It is okay for the GSoC contributor to start coding on their project during this time if the mentor, GSoC contributor and Org Admin agree. This is particularly useful when a GSoC contributor needs to take a break for finals or other life happenings.
 
 This period was added in 2007 to help GSoC contributors integrate with their development community and so encourage them to become lifetime contributors. New contributors to a project outside of GSoC often lurk in a project's chat channel and/or mailing lists for weeks or months before submitting their first patch. The community bonding period is an attempt to improve that experience.
 
@@ -27,4 +28,4 @@ Ideally GSoC contributors are ready to start writing code at the official start 
 
 Plan weekly activities for your GSoC contributor that only take an hour or two.
 
-**Pro Tip**: GSoC contributors are meant to be "in good standing with their community" to continue in the program. If you don't hear anything at all from your accepted GSoC contributor during community bonding, or the GSoC contributor explicitly drops out, tell Google.
+**Pro Tip**: GSoC contributors are meant to be "in good standing with their community" to continue in the program. If you don't hear anything at all from your accepted GSoC contributor during community bonding, or the GSoC contributor explicitly drops out, tell Google and the GSoC contributor will be removed from the program. Community involvement is essential to a successful GSoC and it has to start immediately after acceptance.
