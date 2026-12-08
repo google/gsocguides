@@ -10,7 +10,7 @@ As an org admin, your primary responsibilities are managing the GSoC program adm
 
 ## Establish a Private Communication Channel
 
-It is important for mentors and org admins to have a communication channel that does not involve GSoC contributors, so org admins can speak candidly with mentors. This usually takes the form of a private mailing list or IRC channel, but any agreed-upon medium will work.
+It is important for mentors and org admins to have a communication channel that does not involve GSoC contributors, so org admins can speak candidly with mentors. This usually takes the form of a private mailing list or chat channel, but any agreed-upon medium will work.
 
 ## Managing across Timezones
 
@@ -30,11 +30,13 @@ Occasionally, you'll find yourself with mentors for projects with no GSoC contri
 
 Regular GSoC contributors progress reports to the open source project community are a great tool for keeping your development community engaged and helpful to the GSoC contributors. It also helps provide documentation if there is any doubt about a GSoC contributor's progress, and can help your community identify problem areas for newcomers. Weekly reports via a blog or mailing list post are best; at the very least ask for bi-weekly GSoC contributor reports to your community. Discuss report format and submission timelines before the GSoC contributors application period opens and make sure your potential GSoC contributors understand their reporting responsibilities.
 
+A few orgs that have been successful for many years in GSoC require their GSoC contributors to send a short snippet (4-10 words) to their mentor every day. Even a simple 'sick day' or 'traveling, not working til Tuesday' is sufficient. It keeps the contributor engaged and more likely to request help on roadblocks. Also it keeps them from getting distracted with other parts of life.
+
 Make sure the mentors understand they are primarily responsible for encouraging their GSoC contributors to submit regular reports.
 
 ### Establish up-front guidelines for mentor time involvement
 
-How often should mentors meet with their GSoC contributors? What happens if a mentor needs to be unavailable for several weeks during GSoC? Make sure the mentors understand expected time commitments before they are assigned to a GSoC contributor, and how to arrange for backup if they need to go missing for a bit.
+How often should mentors meet with their GSoC contributors? What happens if a mentor needs to be unavailable for several weeks during GSoC? Make sure the mentors understand expected time commitments before they are assigned to a GSoC contributor, and how to arrange for backup if they need to go missing for a bit. Google suggests mentors meet with their GSoC contributors at least twice a week (one could be an informal sync and the other could be code review asynchronously.
 
 ### Clearly communicate mentor GSoC administrative responsibilities
 
