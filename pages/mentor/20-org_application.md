@@ -22,7 +22,7 @@ The ideas page is the most important part of the organization application. Pleas
 4. Solid understanding of GSoC and its goals - we can see this in your answers to the Org Application questions
 5. Established project - is the org at least 18 months old?
 6. Quality application - did you take the time to answer questions fully? Org apps with just 1 sentence answers show us you don't want to put in the time for the org app so why would Google trust you to devote the time needed to mentor a GSoC contributor?
-7. Most years Google is looking to include more organizations in specific fields. It will vary from year to year. For 2025, Google is looking to accept more organizations involved in security and AI/ML.
+7. Most years Google is looking to include more organizations in specific fields. It will vary from year to year. For 2027, Google is looking to accept more organizations involved in security and AI/ML.
 
 ## Past Success
 
@@ -38,15 +38,15 @@ Incomplete applications are common and result in an automatic rejection by Googl
 
 ## Just Because You Did Everything Right
 
-...doesn't mean you'll be accepted. Every year Google receives many more applications for organizations that want to participate in GSoC than it has capacity to accommodate. Some of the decisions about which organizations are accepted and which aren't come down entirely to space available in the program. Google receives 450+ applications from open source organizations each year that wish to be a part of GSoC and usually only accept around 150-200 organization applications. Thus more than 50% of the organizations that apply each year will be rejected.
+...doesn't mean you'll be accepted. Every year Google receives many more applications for organizations that want to participate in GSoC than it has capacity to accommodate. Some of the decisions about which organizations are accepted and which aren't come down entirely to space available in the program. Google receives 300-400 applications from open source organizations each year that wish to be a part of GSoC and usually only accept around 170-200 organization applications. Thus more than 40-50% of the organizations that apply each year will be rejected.
 
 ## A Note on Umbrella Orgs
 
 Umbrella organizations are organizations that have many sub-projects underneath them. Think Python Software Foundation, Apache Software Foundation, etc. Umbrella orgs serve a dual purpose: they allows Google to accept more organizations in the "space" of just one, and also gives an opportunity to accept a marginally-topical org by putting it under the umbrella of a related org. Also the heavy load of organization administration is handled by the often experienced and veteran organization administrators of the umbrella org, allowing the smaller sub-project to focus on mentoring and their GSoC contributors.
 
-If your application is rejected, the following you may want to consider reaching out to an accepted umbrella org that might be able to accommodate you.
+If your application is rejected, the following year you may want to consider reaching out to an accepted umbrella org that might be able to accommodate you.
 
-## What's On the Application?
+## What's on the Application?
 
 The questions vary from year to year, but will be similar to:
 
@@ -73,3 +73,4 @@ following:
 * Social media links
 * #Tags for technology and topics
 * Organization specific application information
+* AI policy link
