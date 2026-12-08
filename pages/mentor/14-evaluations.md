@@ -38,6 +38,8 @@ This is harsh-sounding advice. However, GSoC stats show that more than 80% of th
 
 Note that GSoC gives mentoring orgs quite a bit of flexibility and cuts them a lot of slack. GSoC contributors need to understand that they are being evaluated from before they are accepted to the end of the program, and that you take the GSoC experience seriously and expect them to do likewise.
 
+Google Summer of Code contributors can be removed during Community Bonding before the coding period begins. Google Admins encourage Org Admins and Mentors to report non-participating contributors so they can be replaced. In GSoC, community involvement is just as important as writing code if not more so.
+
 ## It's Not *Impossible* to Turn Things Around
 
 A true story: Once upon a time there was a student with limited English. The mentor considered the communication difficulty as a potential issue, but the student was enthusiastic, and hoped to use GSoC as an opportunity to improve his English.
