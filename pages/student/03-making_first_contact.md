@@ -32,3 +32,5 @@ At the end of your "listening and research" phase you'll understand how, where a
 * Don't be intimidated. Don't let a bad experience stop you from getting involved. Just relax and think about why you were snubbed and if there's anything that you should be careful about before participating in another conversation.
 
 No matter what, don't wait until the application period to initiate contact - really! Engage with multiple communities once the participating organizations are chosen to get a feel for how different groups work and find the one or two that fit your interests/personality.
+
+Be sure to read the contributor guidelines each organization's contributor guidelines and beginner documentation to understand their preferred communication channels. Keep in mind that organizations receive a high volume of inquiries from December to March and rely on these processes to manage communications effectively.
