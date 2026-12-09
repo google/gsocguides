@@ -6,32 +6,27 @@ permalink: mentor/warning-signs.html
 sidebar: mentor_sidebar
 ---
 
-As a GSoC mentor, you are in the best position to identify "red flags" and warning signs early on. This is critical to addressing problems before they get out of hand. Learn from the mistakes of others, and learn how to identify and mitigate the following warning signs.
+As a GSoC mentor, you are in the best position to spot red flags early and address problems before they get out of hand. Learn from past mentors' experiences and watch for these warning signs:
 
-**Not enough hours in the day**: If your GSoC contributor has a full-time job or is attempting to defend a graduate thesis during the summer, that is probably going to not work if they are trying to do a 350 hour project. Even though your GSoC contributor thinks they will have enough extra time, don't believe them. They won't. If your GSoC contributor has every single minute of every day completely booked, any unexpected event, such as getting sick or a family emergency, derails this plan beyond repair. If your GSoC contributor cannot commit to a specified time schedule, this is an immediate red flag that they need serious help with time management.
+* **Not enough hours in the day**: A full-time job or defending a graduate thesis over the summer rarely leaves enough time for a 350-hour project. Even if your contributor believes they have enough time, they almost certainly won't. When every hour is booked, any unexpected event—such as illness or a family emergency—derails the plan beyond repair. If your contributor cannot commit to a clear schedule, that is an immediate red flag that they need serious help with time management.
+* **Missed meetings**: Skipping a scheduled meeting is a serious warning sign that your contributor isn't taking the process seriously. Address it as early as possible. (If they were simply deep in coding, forgot the meeting, and promptly rescheduled, that may be acceptable.)
+* **Outlandish excuses ("My village was invaded by aliens")**: GSoC contributors have been known to invent implausible excuses for missing milestones. *(You did agree on milestones beforehand, right?)* If you suspect your contributor is lying to you, things are going seriously wrong. Remind them that honesty—"real life got in the way; I'll redouble my efforts next week"—is always better than "my village was invaded by aliens."
 
-**Missing GSoC contributor**:  Missing a predefined meeting is a serious warning sign that your GSoC contributor is not taking the process seriously and this should be remedied as early as possible.  If your GSoC contributor was in such a deep "coding zone" that they forget the meeting, and you have it later on, that might be acceptable.
-
-**"My village was invaded by aliens"**: What is a valid excuse? GSoC contributors have been known to come up with outlandish excuses as to why they are not meeting their milestones. *(You did agree on milestones beforehand, right?)* If you think that your GSoC contributor is lying to you, that is a huge warning that things are going sour. Make sure to remind them that "real life just got in the way, I will redouble my efforts next week" is always better than "my village was invaded by aliens."
-
-**Bad GSoC contributors happen to good mentors**: One thing to keep in mind: *Sometimes bad GSoC contributors happen to good mentors.* Don't take it personally. If a mentor tries their hardest and their GSoC contributor fails, this does not reflect badly on the mentor.
+**Bad GSoC contributors happen to good mentors**: Don't take it personally if a contributor fails despite your best efforts—it does not reflect poorly on you.
 
 ## "Actions Speak Louder Than Words"
 
-This bit of folk wisdom is proven year after year during GSoC. A mentor will write to the mentors mailing list asking for advice about a GSoC contributor that has not performed or has gone missing for a period of time. Mid-term evaluations are coming up and the GSoC contributor has reappeared, reinvigorated, with no shortage of excuses. Now the mentor must decide: "Should I pass this GSoC contributor?".
+This proverb is proven year after year during GSoC. A mentor writes to the mentors mailing list asking for advice about a contributor who has underperformed or disappeared. Just before midterm evaluations, the contributor reappears—full of energy and excuses—leaving the mentor to ask: "Should I pass this GSoC contributor?"
 
-The GSoC mailing list contains story after story from other mentors who ignored the warning signs, only to be disappointed later.  A mentor considers this advice, but focuses on the unique aspects of their particular situation and passes the GSoC contributor...and their story is added to the list the following year.
+The mentors mailing list is full of stories from mentors who ignored the warning signs and were disappointed later. Too often, a mentor reads that advice, focuses on the unique details of their situation, and passes the contributor anyway—only to add their own story to the list the next year.
 
-Here are some specific scenarios to watch out for:
+Watch out for these specific scenarios:
 
-**The Disappearing GSoC contributor**: A GSoC contributor submits a great proposal and is enthusiastic about discussing the project and getting started. You rank them high, they get accepted, and then they drop off the face of the earth. **Fail.**
+* **The disappearing contributor**: A GSoC contributor submits a great proposal and is enthusiastic about getting started. You rank them highly, they get accepted, and then they vanish. **Fail.**
+* **Underperformance**: The contributor participates during the community bonding period, but once coding starts, they seriously underperform—offering excuses when pressed and turning in only scraps of code. Right before the midterm evaluation, they suddenly start committing frantically. **Fail.**
+* **Wrong priorities**: After passing the midterm, the contributor takes an unscheduled two-week holiday or starts a part-time job, seriously hurting the quality or quantity of their work. You address it immediately and they promise to reprioritize, yet the work still isn't produced. **Fail.**
+* **Violating org policies**: Every organization should point contributors to its AI policy and code of conduct early in the application process. Depending on severity, violating these policies can mean immediate removal from the program. Often a mentor or org admin gives a warning, with a second offense leading to removal. These decisions belong to your organization, and Google Admins will remove a GSoC contributor at the Org Admin's request.
 
-**Underperformance**: The GSoC contributor sticks around for the community bonding period, but then it comes time to work. When it comes to actually writing code, they seriously under perform. They offer excuses when pressed, and offer scraps of code here and there. Then comes the mid-term evaluation and they start committing like crazy. **Fail.**
+Depending on your personality, some of these outcomes might seem harsh. You might even blame yourself, thinking that being a better or more attentive mentor would have prevented the problem. Even if you share some of the blame, so does the contributor—it is up to them to perform once expectations are clearly communicated and agreed upon.
 
-**Wrong Priorities**: The GSoC contributor passes the mid-term and then goes on an unscheduled holiday for two weeks or starts a part-time job and the quality or quantity of work is seriously affected. You discuss this with them immediately and they promise to reprioritize, but the work is not produced. **Fail.**
-
-**Violates you Org Policies**: Each org should have their own AI policy and some sort of a code of conduct that they point GSoC contributors to early on during the application process. Violation of these can mean immediate removal from the program depending on the severity. In many cases a mentor or org admin will give the GSoC contributor a warning but a second offense means removal. These decisions are up to the org to decide. Google Admins will remove a GSoC contributor at the Org Admin's request.
-
-Depending on your personality type, some of these might seem harsh. You might also shoulder some of the blame because you think that if you had been a better mentor, more on top of the situation, it would have been avoided. But even if you are partly to blame, so is the GSoC contributor. And it is up to the GSoC contributor to perform when expectations are communicated and agreed upon.
-
-**Pro Tip**: In the event your GSoC contributor's boat is sinking, all mentors are equipped with emergency rocket-propelled jet skis.
+**Pro Tip**: If your GSoC contributor's boat starts sinking, remember that all mentors are equipped with emergency rocket-propelled jet skis.

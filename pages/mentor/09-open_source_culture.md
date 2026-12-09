@@ -6,56 +6,56 @@ permalink: mentor/open-source-culture.html
 sidebar: mentor_sidebar
 ---
 
-When you encounter an open source group for the first time, it may be a bewildering experience. Whether posting to a mailing list for the first time, blogging about the project you're taking on or hanging out on an IRC channel - the way people interact, and what they expect from each other is pretty different than in classroom or with friends and family.
+Encountering an open source community for the first time can feel bewildering. Whether you're posting to a mailing list, blogging about your project, or chatting on IRC, the way people interact—and what they expect from each other—is quite different from a classroom or conversations with friends and family.
 
 ## Openness and Sharing
 
-Open source communication can vary a lot. A core value held in common is that sharing code is good. Regardless of license, language or indentation style, open source developers create, share and modify source code together.
+Open source communication varies widely, but it shares one core value: sharing code is good. Regardless of license, programming language, or indentation style, open source developers create, share, and modify source code together.
 
-Working on code together means a lot of things: transparency, directness and cooperation are words that are often mentioned by developers when describing the process. It can involve bug reports, code refactoring, implementing new features, documentation, project management and advocacy.
+Collaborating on code involves transparency, directness, and cooperation across many activities, including bug reports, code refactoring, new features, documentation, project management, and advocacy.
 
-Amazingly, the ways in which people actually share code are as varied as the individuals involved. Even if you have previous experience with other open source projects, keep in mind that you still need to take the time to learn how the new open source project works, and acquaint yourself with their particular brand of sharing.
+The ways people share code are as varied as the individuals involved. Even if you have worked on other open source projects before, take time to learn how each new community operates and shares work.
 
-One aspect of "open culture" is that people are informal. People address each other by first name. They tend to speak directly to one another, regardless of social status or formal title. Disagreements about code, whether as profound as which algorithm is most appropriate, or as seemingly mundane as how many spaces are used for indentation, are aired in public. This process is very intimidating to newcomers, who might be concerned about having their words immortalized on the Internet, and worse, saying something wrong or embarrassing. The only way to get over this fear is to practice and participate publicly.
+Open source culture is generally informal. People address each other by first name and speak directly, regardless of social status or formal title. Disagreements—from choosing the right algorithm to deciding how many spaces to use for indentation—happen in public. This can intimidate newcomers who worry about having their words archived online or saying something wrong or embarrassing. The only way to overcome that fear is to practice and participate publicly.
 
-Although "open culture" is generally informal, it is important to remember that you still need to mind your manners when participating in conversations.
+Informality doesn't mean rudeness, however—good manners still matter in every conversation.
 
 ## Remote Communication
 
-Many projects involve individuals who are working not only in different cities, countries and continents, but collaborating across major cultural and language differences. And rather than having procedures or policies on how to interact with one another handed down from HR departments or other authorities, communication practices evolve between individuals over time.
+Many projects bring together people across different cities, countries, continents, languages, and cultures. Rather than relying on HR departments or formal authorities to set rules, open source communities evolve their communication practices organically.
 
-Because there are few rules around working together on open source projects, there is a lot of freedom to share directly with one another. This freedom is at the core of what attracts many people to open source software. Multi-cultural projects offer an incredible opportunity to share knowledge between individuals directly. With sharing, however, comes a responsibility to inform new participants about expectations for communication and ways to solve misunderstandings to the benefit of all.
+With few formal rules, contributors enjoy great freedom to collaborate directly—a major reason many people are drawn to open source. Multicultural projects offer an incredible opportunity to share knowledge across borders. That freedom also comes with a responsibility to communicate expectations clearly to newcomers and resolve misunderstandings constructively.
 
-Be mindful of cultural assumptions about race, gender, sexual orientation and disability. People often make assumptions, have stereotypes or are biased in ways that no one can control. The best practice is to assume that people don't mean any harm, and when they're told respectfully that they've offended or hurt someone, that they'll stop whatever it is that they are doing that is harmful.
+Be mindful of cultural assumptions and unconscious biases around race, gender, sexual orientation, and disability. The best practice is to assume people don't mean harm—and trust that when respectfully told they've offended or hurt someone, they will stop.
 
-All that tolerant rhetoric aside, it is never productive for an open source project to allow individuals who consistently try to cause harm to others to do so. If you are causing undue problems don't be surprised if you are asked to discontinue your participation regardless of your contributions. It's often better for an open source project to ask someone to leave, than to allow them to harm others and in turn, cause other productive members of your team to depart.
+That said, no project benefits from tolerating people who consistently harm others. Anyone who causes ongoing problems can expect to be asked to leave, regardless of their technical contributions. Asking a harmful participant to leave is far better than letting them drive away productive members of the community.
 
 ## Abbreviations and Slang
 
-People come up with abbreviations and slang that are meaningful inside the group, but not necessarily to outsiders. Ask questions when you don't understand a term, a joke or some arcane bit of project lore.
+Communities often develop abbreviations, slang, and inside jokes that make sense to regulars but confuse newcomers. Don't hesitate to ask when you don't understand a term, a joke, or a piece of project history.
 
-Here are a few useful resources for teasing out meaning from initialisms, acronyms and abbreviations:
+These resources can help decode unfamiliar acronyms and abbreviations:
 
-* Urban Dictionary (<http://www.urbandictionary.com>)
-* Webster's Online Dictionary (<http://www.merriam-webster.com/>)
-* Acronym Finder (<http://www.acronymfinder.com/>)
-* A to Z word finder (<http://www.a2zwordfinder.com/>)
+* [Urban Dictionary](http://www.urbandictionary.com)
+* [Webster's Online Dictionary](http://www.merriam-webster.com/)
+* [Acronym Finder](http://www.acronymfinder.com/)
+* [A to Z Word Finder](http://www.a2zwordfinder.com/)
 
 ## Volunteerism and Gift Economies
 
-Donated time is the life blood of open source projects. Many individuals contribute their time and energy without any expectation of compensation or even a simple "thank you" in return.
+Donated time is the lifeblood of open source projects. Many people contribute their time and energy without expecting payment—or even a simple "thank you."
 
-Contributions to projects are often self-directed, with developers having a personal itch to scratch in the form of a new feature, by correcting a bug that they've encountered or by implementing something from a TODO list. Projects operating in this way may seem chaotic if you are only familiar with top-down management - where teachers, professors or bosses tell you what to do and when. Of course, some projects do have clearly defined project management, with milestones and tasks meted out carefully.
+Contributions are often self-directed: developers build a feature they need, fix a bug they ran into, or pick up an item from a TODO list. If you are only familiar with top-down management—where teachers, professors, or bosses assign every task—this can seem chaotic. Of course, some projects do use structured project management with defined milestones and carefully assigned tasks.
 
-Because many (or in some cases all) contributors are volunteering, methods of coercion available to businesses are not available. The best way to collaborate is to behave in a way that encourages others, and ultimately, makes people want to contribute. Some easy ways to encourage volunteerism include:
+Because many (or all) contributors are volunteers, workplace pressure and coercion don't work. The best way to collaborate is to encourage others and make them want to contribute. Simple ways to encourage volunteerism include:
 
-* Saying thank you
-* Giving compliments when they are deserved, regularly and in public
-* Publicizing cool hacks and features as they are implemented, in blog posts and on the mailing lists
-* Promptly committing useful code
-* Responding promptly to requests for information
-* Clearly defining ways to contribute to your project (TODO lists are great!)
+* Saying thank you.
+* Giving sincere compliments regularly and in public.
+* Highlighting clever solutions and new features in blog posts and on mailing lists.
+* Merging useful code promptly.
+* Responding promptly to questions and requests for information.
+* Clearly documenting ways to contribute (TODO lists work great).
 
-Consider treating every patch like it is a gift. Being grateful is good for both the giver and the receiver, and invigorates the cycle of virtuous giving.
+Consider treating every patch like a gift. Expressing gratitude benefits both the giver and the receiver, and keeps the cycle of generous giving going.
 
-Overall, your goal is to help create and maintain an atmosphere around contribution that is enjoyable. What that means will vary significantly depending on the project, but certainly the above points apply to any project.
+Ultimately, your goal is to help build and maintain an enjoyable environment for contributing. What that looks like varies by project, but these principles apply everywhere.

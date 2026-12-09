@@ -6,66 +6,84 @@ permalink: mentor/best-practices.html
 sidebar: mentor_sidebar
 ---
 
-Effective communication between mentor and GSoC contributor is absolutely vital to a successful and rewarding GSoC experience. Here are some tips for encouraging good communication:
+Effective communication between mentor and GSoC contributor is essential for a successful, rewarding GSoC experience.
 
-**Share contact details**: Swap contact information with your GSoC contributor and org admin early on. If your contact information changes, be sure to tell people, and make sure your GSoC contributor does too. Be sure to keep the org admin informed about when you may be unavailable to your GSoC contributor, so that they are not caught unaware when your GSoC contributor contacts them.
+## Communication Tips
 
-You need to take care if you are planning a trip during the summer, especially if it is more than a few days, or near milestones in the GSoC timeline. If you coordinate with your GSoC contributor beforehand and give them sufficient work to chew on, it can go smoothly. What you don't want is for your GSoC contributor to be blocked on something while you are inaccessible and do nothing until you return. Make sure to give your GSoC contributor many different tasks to work on, so that they can work on something else if you are not available. This is a great time to utilize a secondary mentor to act as a backup in your absence. Be sure another mentor (or org admin) is available to complete the evaluation if you're unavailable.
+### Share Contact Details
 
-**Choose communication channels**: Decide upfront how you are going to communicate with your GSoC contributor and what type of technology or medium you are going to use. Don't wait until mid-way through GSoC to figure out that one of you can't get your microphone working on your desktop for voice chat.
+Swap contact information with your GSoC contributor and org admin early. Let everyone know if your details change, and make sure your contributor does the same. Tell your org admin in advance whenever you will be unavailable so they aren't caught off guard if your contributor reaches out.
 
-It's good to make use of multiple means of communication, as different platforms can complement each other. Instant methods like IRC or IM or Slack channels are great for getting a quick answer or for interactive discussion, but require both parties to be available at once. Public communications are generally preferable to private ones.
+Plan ahead for summer travel, especially trips longer than a few days or near GSoC milestones. Coordinate with your contributor beforehand and line up multiple tasks so they can switch to other work if they get blocked while you are away. Ask a secondary mentor to act as backup in your absence, and make sure another mentor or org admin is available to complete any evaluations due while you're gone.
 
-Although some people prefer text-only communication, it is very helpful to talk on the phone or video-chat with your GSoC contributor at least once at the beginning of the program and again midway through. Hearing a voice or seeing a face can help people feel more connected, creating a sense of mutual respect and responsibility. Feedback from GSoC contributors has made it clear they really enjoy having weekly or bi-weekly video chats with their mentors or community members.
+### Choose Communication Channels
 
-**Decide on the frequency of reports**: Discuss and decide the frequency and form of status reports upfront. Many organizations require GSoC contributors to deliver weekly status reports, some require daily reports. Do not wait until the midterm to get a status report, that never ends well. Make sure you clearly delineate in what format the reports should be delivered and what information needs to be included.  Providing an outline or template can be helpful.
+Decide upfront which tools you will use and test them early. Don't wait until halfway through GSoC to discover that someone's microphone doesn't work for voice calls.
 
-**Establish frequent chatter**: You really want to be hearing from your GSoC contributor more often than once a week, as this is a long time for a GSoC contributor to be stuck or heading up a blind alley. Be sure to encourage and instigate communication throughout the week.
+Use multiple complementary channels. Real-time tools like IRC, IM, or Slack are great for quick answers and interactive discussions, though they require both people to be available at once. Whenever possible, prefer public channels over private messages.
 
-**Provide a safe environment**: Create an environment in which your GSoC contributor feels comfortable enough to ask questions that may sound "stupid". This will help the GSoC contributor to avoid getting stuck, and foster positive mentor-GSoC contributor and GSoC contributor-community relationships. Good relationships are extremely important for GSoC success, and for fostering and encouraging long-term contributors.
+Even if you prefer text-only communication, talk by phone or video call at least once at the beginning of the program and again at the midpoint. Hearing a voice or seeing a face builds connection, mutual respect, and accountability. Feedback from GSoC contributors consistently shows they enjoy weekly or bi-weekly video chats with their mentors or community members.
 
-Here are some ways to help your GSoC contributor understand that her question is valuable:
+### Agree on Status Reports
 
-**Avoid gruff "RTFM" replies**: It's likely the GSoC contributor will ask questions which are answered somewhere in your project's documentation. However, do take a few moments extra to politely point to the information, or you'll risk the GSoC contributor feeling reluctant to ask next time they have a question.
+Decide upfront on the frequency and format of status reports. Many organizations require weekly reports; some require daily updates. Never wait until the midterm evaluation to ask for a status report—that never ends well. Clearly define what information to include, and consider providing an outline or template.
 
-**Ask some stupid questions yourself**: Chances are your GSoC contributor knows some things you don't know or that you've just forgotten. Don't be afraid to ask your GSoC contributor questions.
+### Check In Frequently
 
-**Be inclusive**: If you're asked a question which someone else in your project could answer better, put your GSoC contributor in touch with them. Invite your GSoC contributor to participate in your community events, not just the core development processes. Invite your GSoC contributor to attend group retreats or related conferences.
+Aim to hear from your GSoC contributor more than once a week. A full week is too long for someone to stay stuck or head down the wrong path. Actively encourage and initiate check-ins throughout the week.
 
-**Introduce your GSoC contributor to the community's communication style**: Many groups have developed codes of conduct, such as the [Fedora IRC Helpers Code of Conduct](http://fedoraproject.org/wiki/IRC_helpers_code_of_conduct), which help initiate new members and guide the interactions of existing members. You are encouraged to read the code of conduct and think about which issues and solutions might apply to your group. Please also check out [Google's Community guidelines](https://opensource.google/conduct/).
+### Provide a Safe Environment
 
-**Follow mailing list etiquette**: The GSoC mentors mailing list has more than 16000 subscribers. If you have a question for the Google team, reach out via the [GSoC contact page](https://developers.google.com/open-source/gsoc/contact) instead of emailing the list. Please take a moment to review list [etiquette](https://www.google.com/search?q=mailing+list+etiquette).
+Create an environment where your GSoC contributor feels comfortable asking questions that might feel "stupid." This prevents them from getting stuck and builds positive relationships with you and the community—both critical for GSoC success and long-term contributor retention.
 
-**Address communication disconnects**: When working with people for the first time, a best practice is to assume that they do not mean any harm. If your GSoC contributor makes a comment via email that offends another member of the community, it's appropriate and constructive to speak up and address the issue. Assuming that the comment was the result of misunderstanding, rather a result of malice, allows you to ask questions and help your GSoC contributor adjust to your community's communication style.
+Help your GSoC contributor see that their questions are valued:
 
-After asking questions, you can then offer an explanation to a person or a suggestion on how they could behave or phrase their comments differently in the future. When offering coaching on how to behave, be mindful of embarrassing your GSoC contributor in public about what's happened, or demanding apologies. If possible, talk to your GSoC contributor one on one, using an immediate communication medium like IM, IRC, the telephone or a face-to-face conversation. This is better than sending email. Remember that you're telling someone that they did something wrong; keep in mind how you'd feel if someone was telling you that you'd made a mistake.
+* **Avoid gruff "RTFM" replies**: Contributors will likely ask questions already answered in your documentation. Take an extra moment to politely point them to the right page, or they may hesitate to ask next time.
+* **Ask basic questions yourself**: Your contributor likely knows things you don't—or have forgotten. Don't hesitate to ask them questions.
+* **Be inclusive**: If someone else in your project can answer a question better, connect your contributor with them. Invite your contributor to community events beyond core development, such as group retreats or related conferences.
 
-**Apologize Effectively**: Making apologies is a fact of human life, and open source communities are no exception. In the event that you or a GSoC contributor finds themselves needing to make an apology, there are a few things that might help you apologize effectively:
+### Share Community Communication Norms
 
-* Make the apology as soon as possible
-* Make it clear in the subject line that you're apologizing
-* Make it an honest apology and not a defensive statement in disguise
+Many communities publish codes of conduct—such as the [Fedora IRC Helpers Code of Conduct](http://fedoraproject.org/wiki/IRC_helpers_code_of_conduct)—to onboard newcomers and guide member interactions. Review your community's code of conduct and consider which guidelines apply to your group. Also review [Google's Community guidelines](https://opensource.google/conduct/).
+
+### Follow Mailing List Etiquette
+
+The GSoC mentors mailing list has more than 16,000 subscribers. If you have a question for the Google team, use the [GSoC contact page](https://developers.google.com/open-source/gsoc/contact) instead of emailing the list. Take a moment to review standard mailing list [etiquette](https://www.google.com/search?q=mailing+list+etiquette).
+
+### Address Communication Disconnects
+
+When working with someone new, assume they mean no harm. If your GSoC contributor sends a message that offends another community member, speak up constructively. Assuming the issue came from a misunderstanding rather than malice lets you ask questions and help your contributor adjust to your community's communication style.
+
+After listening, explain the impact and suggest how they might phrase things differently in the future. Avoid embarrassing your contributor in public or demanding public apologies. Whenever possible, talk one-on-one over an immediate channel—like IM, IRC, phone, or video chat—rather than email. Remember that you are telling someone they made a mistake; keep in mind how you would feel in their place.
+
+### Apologize Effectively
+
+Everyone needs to apologize sometimes, including in open source communities. When you or your contributor need to apologize:
+
+* Apologize as soon as possible.
+* Make it clear in the subject line that you are apologizing.
+* Offer an honest apology, not a defensive statement in disguise.
 
 ## Giving and Receiving Criticism
 
-Mailing list culture and public code review can be a rude awakening for newcomers. Submitting a patch to a mailing list might be a GSoC contributor's first experience with public critique of their code.
+Mailing list culture and public code review can be a shock for newcomers. Submitting a patch to a mailing list may be a GSoC contributor's first experience with public critique of their code.
 
-Project policies vary widely on how contributions are treated. Some encourage committing early and often, hopefully maintaining a stable branch for bug-fixes. Others refuse to commit code to the core repository until a patch is fully discussed, tested and documented. Most projects lie somewhere in between.
+Project policies vary widely. Some encourage committing early and often while maintaining a stable branch for bug fixes; others refuse to merge code into the core repository until a patch is fully discussed, tested, and documented. Most projects fall somewhere in between.
 
-All projects engage in some form of code review and the inevitable criticism. Having people look at and ask questions about your code is a fact of working in the open source world. Direct code review is one of the great strengths of open source development. Direct review helps people hone their coding skills and learn rapidly from others. Bugs are found quickly and fixed. The whole process is documented in source control repositories and mailing lists and made available online.
+Every project uses some form of code review, and receiving critique is a normal part of open source work. Direct code review is one of open source's greatest strengths: it helps developers sharpen their skills, learn quickly from others, and catch bugs early, while documenting the process openly in repositories and mailing lists.
 
-Here are some ways that you can help GSoC contributors prepare for code review:
+Help your GSoC contributors prepare for code review:
 
-* Provide example mailing list threads or a list of the types of questions that are asked about code.
-* Direct GSoC contributors to review coding standards that apply to your project.
-* Go through an example code review on the GSoC contributor's first code sample submission that matches as closely as possible the process that your project normally uses.
+* Share example mailing list threads or common types of questions asked about code.
+* Direct contributors to your project's coding standards.
+* Walk through a sample code review on their first code submission, matching your project's normal process as closely as possible.
 
-People are more likely to respond positively to criticism from those that they trust and respect. Try introducing GSoC contributors to the people that are likely to comment on their code, and explaining the role that those people play in the group. Also, encourage GSoC contributors to both defend technical decisions, and be gracious in admitting mistakes.
+People respond more positively to criticism from those they trust and respect. Introduce GSoC contributors to the people likely to review their code and explain each reviewer's role in the project. Encourage contributors both to defend their technical decisions and to admit mistakes graciously.
 
-Code, in addition to being mathematical and scientific, has been compared to poetry or creative writing. Most developers associate a sense of ownership and creative discovery with their code. You may have "gotten over" the bruised ego you received the first time that someone criticized your variable name or algorithm choice. However, your GSoC contributor may be experiencing this pain for the first time. A simple "thank you" when GSoC contributors publish code, send email to a mailing list or make other contributions goes a long way.
+Like poetry or creative writing, code often carries a strong sense of ownership and personal pride. You may have moved past the bruised ego of the first time someone criticized your variable name or algorithm choice, but your contributor may be experiencing that sting for the first time. A simple "thank you" when they publish code, email a mailing list, or make other contributions goes a long way.
 
-Make an effort to assist a GSoC contributor in their first steps into your community. Offer to proofread emails, blog posts, or patches. You don't want to do all the work for them, but you can help GSoC contributors feel confident in their communication, especially when they're just starting out.
+Support your contributor's first steps into the community. Offer to proofread early emails, blog posts, or patches. You shouldn't do the work for them, but early guidance helps them communicate with confidence.
 
-**Pro Tip**: A good status report should include a few items that went well during the previous period, and a few problems that were encountered and how they were addressed.
+**Pro Tip**: A good status report includes a few things that went well during the past period, along with any problems encountered and how they were resolved.
 
-**Don't Be That Person**: Don't ever give your GSoC contributor the impression that you think that only stupid people ask questions.  Be nice.  Remember that you were once a beginner.
+**Don't Be That Person**: Never make your GSoC contributor feel that only stupid people ask questions. Be kind—remember that you were once a beginner.
