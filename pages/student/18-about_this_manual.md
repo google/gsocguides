@@ -6,29 +6,24 @@ permalink: student/about-this-manual.html
 sidebar: student_sidebar
 ---
 
-This guide was originally written during a Book Sprint sponsored by Google and
-facilitated by FLOSS Manuals. The manual was written in two days but the
-maintenance of the manual is an ongoing process to which you may wish to
-contribute. A second sprint occurred in 2010 to update the manual (adding the
-Org Admin section) and to write the Students Guide ("Flipping Bits not
-Burgers").
-
-An update of the manual was done in December 2017 and what was quite impressive
-is how few changes had to be made as all of the advice the original authors gave
-in this manual still stand today.
-
-Another update was done in November 2021 to reflect the eligibility and
-flexibility changes to the GSoC program for 2022.
+This guide was originally written in two days during a Book Sprint sponsored by
+Google and facilitated by FLOSS Manuals, and it continues to be maintained with
+help from community contributors. A second sprint in 2010 updated the manual
+(adding the Org Admin section) and created the Students Guide ("Flipping Bits
+not Burgers").
 
 In October 2017, the guide moved from <http://www.flossmanuals.net> to GitHub.
+A December 2017 update required surprisingly few changes—the original authors'
+advice still holds up today. Another update in November 2021 reflected the 2022
+GSoC eligibility and flexibility changes.
 
 ## How to Contribute to This Manual
 
-See the CONTRIBUTING file in the source repository.
+See the `CONTRIBUTING` file in the source repository.
 
 ## About the Authors
 
-Except where noted, the following individuals were part of both the 2009 and 2010 GSoC Book Sprint. We thank them for their tireless efforts to create this first-of-its-kind volume.
+Except where noted, the following individuals participated in both the 2009 and 2010 GSoC Book Sprints. We thank them for their tireless efforts to create this first-of-its-kind volume.
 
 **Alexander Pico**
 
