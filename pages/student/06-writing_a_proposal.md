@@ -20,7 +20,7 @@ This program is the Google Summer of _Code._ If you are less than fluent in the 
 
 ## Elements of a Quality Proposal
 
-Most organizations have their own proposal guidelines or templates. You should be extraordinarily careful to conform to these. Most organizations have many, many proposals to review. Failure to follow simple instructions is highly likely to land you at the bottom of the heap. Be especially careful to follow their instructions on using (or not using) AI-generated materials. Using AI-generated materials is an automatic reject for some orgs.
+Most organizations have their own proposal guidelines or templates. You should be extraordinarily careful to conform to these. Most organizations have dozens and even hundreds of proposals to review. Failure to follow simple instructions is highly likely to land you at the bottom of the heap or completely ignored. Be especially careful to follow their instructions on using (or not using) AI-generated materials. Using AI-generated materials is an automatic reject for most orgs.
 
 There are certain elements of the proposal that should apply to every organization. Proper attention to these elements will greatly improve your chances of a successful proposal.
 
@@ -30,7 +30,7 @@ Putting your full name on the proposal is not enough. Provide full contact infor
 
 **Title**
 
-Your title should be short, clear and interesting. The job of the title is to convince the reviewer to read your synopsis. Do not put your name in the title. Many orgs suggest using the name of the project idea or something similar in your title to make it easier to differentiate which project idea your proposal is for.
+Your proposal title should be short, clear and interesting. The job of the title is to convince the reviewer to read your synopsis. Do not put your name in the title. Many orgs suggest using the name of the project idea or something similar in your title to make it easier to differentiate which project idea your proposal is for. If you are applying to an umbrella organization (ASF, Python Software Foundation, NumFOCUS, The Linux Foundation, etc.) then your org likely wants you to use the same of the sub-project in your title so they can easily sort through the proposals.
 
 **Synopsis**
 
@@ -66,7 +66,7 @@ about your plans.
 
 Submit your proposal early during the application period so that the organization mentors can review it and ask you questions or request more detail on aspects of your proposal before the final deadline. You can edit the proposal as many times as you wish before the application deadline. You may even want to label the proposal as a draft so it is clear you are looking for feedback before submitting the final proposal.
 
-Remember, thousands of potential GSoC contributors are submitting proposals so it can take organizations a few days or even a week+ to get back to you if they have questions. So the earlier you submit a well written draft proposal, the more time they have to give you feedback on it so you can make it stronger and understand more of what they are looking for.
+Remember, thousands of potential GSoC contributors are submitting proposals so it can take organizations a few days or even a week+ to get back to you if they have questions. And in some organizations they won't be able to give feedback on your proposal at all. The earlier you submit a well written draft proposal, the more time they have to give you feedback on it so you can make it stronger and understand more of what they are looking for.
 
 Follow the instructions from the organizations on the content and format of your proposal.
 
@@ -110,7 +110,7 @@ Even given this list, there's plenty of room for cool work. Given the opportunit
 
 ## General Notes
 
-While there is an official limit of three submitted proposals, it is okay to submit more than one high-quality proposal. If you have several strong possibilities for the same organization, consider submitting several proposals. Organizations will figure out which one they like best. But avoid sending many medium-quality proposals and concentrate on fewer high-quality proposals.
+While there is an official limit of two submitted proposals, it is okay to submit more than one high-quality proposal. If you have several strong possibilities for the same organization, consider submitting several proposals. Organizations will figure out which one they like best. But avoid sending multiple medium-quality proposals and concentrate on a high-quality proposals.
 
 Most organizations are risk averse. It is better for everyone if your project is under-scoped and sure to complete; as opposed to a large-ish project which may not get done. Under-scoping is an annoyance. Incomplete is a disaster.
 
