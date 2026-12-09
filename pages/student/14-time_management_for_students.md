@@ -6,46 +6,48 @@ permalink: student/time-management-for-students.html
 sidebar: student_sidebar
 ---
 
-Well, 12 weeks isn't a lot of time to write all the code and have all the fun that you're supposed to have during GSoC. Efficient time management goes a long way in helping you make the most of your GSoC experience. Even though Google puts out a timeline for making sure that things do happen on time, you and your mentor should come up with a custom time line that fits in well with your project requirements and also with your plans for the summer.
+Twelve weeks passes quickly when you are writing code and getting involved in a community. Good time management helps you get the most out of GSoC. Alongside Google's official schedule, create a custom timeline with your mentor that fits your project and your summer plans.
 
-You and your mentor can decide together (with the organization administrator's approval) that you wish to extend the project longer than the standard 12 weeks (for medium and large projects) up to 22 weeks. Be sure you have a clear path and expectations on how the work will be divided over this new adjusted timeframe. Maybe there is a full month in the middle where you have finals or are expecting a child and know you won't be able to fully commit to GSoC during that time, that can be okay as long as you and your mentor have agreed on a plan together.
+For medium and large projects, you and your mentor (with org admin approval) can extend the timeline beyond the standard 12 weeks—up to 22 weeks. Make sure you agree clearly on how the work is divided across the adjusted period. If you will be unavailable for a stretch (for example, during final exams or while expecting a child), that can work as long as you and your mentor plan around it together.
 
-The following are some suggestions that can help you to manage your time well:
+These practices will help you manage your time well:
 
-**Community Bonding Period**
+## Use the Community Bonding Period
 
-There's already a complete section in the guide on this. (It is *that* important.) Use this time to get familiar with your community, setup your development environment and get an early start on the code development. This is time where you're getting to know your mentor and other GSoC contributors. Chat with them in chat rooms, ask questions and share ideas on projects and get ready to begin the fun ride ahead.
+There is an entire section of this guide on Community Bonding because it is *that* important. Use those weeks to learn the community, set up your development environment, start early on your code, and get to know your mentor and fellow contributors in chat.
 
-**Be upfront about your time commitment**
+## Be Upfront About Your Time Commitment
 
-GSoC needs an investment of about 90 hours for small projects, 175 hours for medium size projects and 350 hours for large projects. If you know in advance that you'll need to take a few days or even weeks of vacation/break during the Summer of Code, you should communicate that with your mentor beforehand and plan to make up for lost days by extending the standard 12 week program or having heavier coding weeks to accommodate the missed time. You and your mentor have the opportunity to add some flexibility into your schedule up to a point. However, you both will need to agree on any planned breaks, an adjusted end date for your project, etc.
+Plan for roughly 90 hours on a small project, 175 hours on a medium project, and 350 hours on a large project. If you know you will need days or weeks off, tell your mentor in advance so you can make up the time by extending the 12-week timeline or scheduling heavier coding weeks. Both of you must agree on planned breaks and any adjusted end date.
 
-**Regular meetings with your mentor**
+## Meet Regularly With Your Mentor
 
-You should absolutely, absolutely make sure you're interacting often with your mentor through mutually agreed upon communication channels. It is extremely important that you and your mentor are on the same page in terms of the project status and plans. Your mentor is your biggest resource and you should make sure that you capitalize on that well.
+Check in often using the communication channels you agreed on. Staying aligned on progress and next steps ensures you make full use of your mentor—your most valuable resource.
 
-**Have mini-goals for each week**
+## Set Weekly Mini-Goals
 
-It always helps to set short-term goals that you can discuss with your mentor. Breaking down your project into smaller tasks helps in many ways:
+Break your project into short-term tasks to discuss with your mentor each week:
 
-* It gets you started!! You have a smaller, well-defined task to work on which is easier to manage.
-* Mini-goals help create a road map to get to the final output you're trying to produce.
-* Smaller goals are less daunting, and completing a small goal gives you the confidence to tackle the next one.
+* **Easier to start:** Small, well-defined tasks are simpler to jump into and manage.
+* **Clearer roadmap:** Weekly milestones map a steady path to your final deliverable.
+* **Steady momentum:** Completing smaller goals builds confidence for the next one.
 
-**Regular code reviews**
+## Request Regular Code Reviews
 
-Regular code reviews are extremely important for staying on track. Don't be afraid to ask for them as frequently as you need them. It is much better to ask for a code review after 10 or 20 lines instead of hundreds of lines. If your mentor tells you that you are going about something the wrong way, you don't want to find out *after* writing a ton of useless code.
+Ask for code reviews as often as you need them. Reviewing 10 or 20 lines early is far better than discovering you went in the wrong direction *after* writing hundreds of lines.
 
-**Maintain a log to keep track of your progress**
+## Keep a Progress Log
 
-Keeping a log of your progress is a great way to monitor progress both for yourself, your mentor and anyone else. It also turns out to be valuable in cases when you need to go reconsider a decision and figure out why you made that choice in the first place. Blogging is a good way to achieve this, since you may get good advice in the way of comments from people that you normally wouldn't communicate with, and it gives you a bit of limelight as well.
+Writing down your progress helps you, your mentor, and the community track your work—and helps you remember why you made earlier decisions. Blogging is a great format: it raises your visibility and can bring helpful advice from readers outside your immediate team.
 
-**Handling the time-zone differences**
+## Account for Time-Zone Differences
 
-It's very likely that your mentor is in a different time zone than you are. Be sure that you take this into account while you're preparing your plan. Time zones should be included for any meeting times, and UTC is often the best time zone to use, since it is not affected by Daylight Savings Time.
+Your mentor is likely in a different time zone. Factor this into your schedule and always specify the time zone for meetings. UTC is often the easiest choice because it does not change for Daylight Saving Time.
 
-**Be prepared for the unexpected**
+## Plan for the Unexpected
 
-Things usually don't go the way you plan them. Make sure you have room for the unplanned changes. It's always best to keep aside some buffer time that you can use in case you do digress from your original plan and save yourself from considerable pain and panic attacks.
+Things rarely go exactly as planned. Build buffer time into your schedule so unexpected detours don't cause stress or last-minute panic.
 
-Of course, do remember that GSoC is not just all coding and working. It's about having fun too! If you manage your time well, you will have a great Summer of Code, meet interesting people and have lots of fun.
+## Enjoy the Experience
+
+GSoC isn't only about coding—it's about having fun too. Managing your time well leaves room to meet interesting people and enjoy your summer.

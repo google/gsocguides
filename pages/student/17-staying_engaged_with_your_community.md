@@ -6,11 +6,11 @@ permalink: student/staying-engaged-with-your-community.html
 sidebar: student_sidebar
 ---
 
-A glorious summer has ended. GSoC is now over—but only officially. Your obligation to the program has been met, but your opportunities still abound. Make the "summer" last by staying involved in your community. Yes, it's now *your* community. Make the most of it. We have a couple of suggestions that can help you make your experience last beyond the summer.
+GSoC may be officially over, but your opportunities are just getting started. Make the experience last by staying involved in what is now *your* community. Here are a few ways to stay engaged beyond the program.
 
 ## Maintaining Your Project
 
-You worked on a wonderful project during the summer. You can't abandon it just because the summer ended! After all, it's your *baby*. One way to make sure that your project keeps on growing is by maintaining it well, adding new features to it. There might be a few loose ends that you weren't able to tie up during the coding period. If there's anything in (or not in) your code that's keeping you awake at night, you can always work on that after the coding period ends.
+You worked hard on your project—don't abandon it just because GSoC ended! Keep it growing by maintaining the code, adding features, and tying up any loose ends you didn't get to during the coding period.
 
 "Please do the communities a favour by not abandoning your projects after the GSoC results are announced, or the boogeyman will get you.[!!!] "
 
@@ -18,27 +18,27 @@ Lalith Suresh P., Network Simulator 3, GSoC Student
 
 ## New Projects
 
-Do you have other amazing ideas for projects? Why wait until next GSoC to get started on them. You should start working on them right away. You know the folks in your community well now, and you know where to shout for help. Just get started on your wonderful new project idea; you can even get it accepted as a GSoC project next year!
+Have another great project idea? Don't wait until next year's GSoC to begin. You already know the community and where to ask for help, so jump in now—your idea could even become a GSoC project next year.
 
 ## Retreats and Hackfests
 
-A lot of organizations host opportunities to meet face-to-face throughout the year. Attend if there's one happening close by. They're great fun! In fact, you can help organize such activities or even start a local chapter of your community in your area if you have enough people around.
+Many organizations hold in-person meetups, retreats, or hackfests during the year. Attend one if it's nearby—they're a lot of fun. You can also help organize events or start a local chapter if enough community members live in your area.
 
-## Spread the word
+## Spread the Word
 
-You had a great time this summer. It's your turn now to tell your friends about it. GSoC is also about growing the open source community. Share your GSoC success story with others and inspire them too!
+If you had a great GSoC, tell your friends about it! Sharing your story inspires new contributors and helps grow the open source community.
 
-## Present your work
+## Present Your Work
 
-You can present your project at some of the open source conferences. The open source community is very much interested in finding out about the cool things that people have been working on. Conferences are a great way of doing that. If possible, you should attend a conference and use the opportunity of presenting your project to other people. It gets you great feedback on your project and helps you find out about other cool things happening in the open source world.
+Consider presenting your project at an open source conference. Communities love hearing about interesting work, and speaking at a conference gives you valuable feedback while introducing you to other open source projects.
 
 ## Next Summer
 
-There are so many ways that you can help your organization and the open source community for the next Google Summer of Code. You can submit project ideas, apply again as a GSoC contributor or even become a mentor for a project. You can even contribute by just idling in the chat channels, helping out the new folks who come looking for advice.
+There are many ways to stay involved in future GSoC cycles: submit project ideas, apply again as a GSoC contributor, become a mentor, or simply hang out in chat channels to help newcomers find their footing.
 
-## Stay connected
+## Stay Connected
 
-Everyone likes to hear back from friends and people they've worked with. Be sure to stay in touch with your mentors, other GSoC contributors and the many great friends that you've made during GSoC.
+People love hearing from friends and past collaborators. Stay in touch with your mentors, fellow GSoC contributors, and the friends you made along the way.
 
 "GSoC may be over, but I'm really hoping my contribution to the Congress application will go beyond that. I'll be sure to stay in touch with Eric and the Sunlight Foundation. "
 

@@ -6,26 +6,34 @@ permalink: student/evaluations.html
 sidebar: student_sidebar
 ---
 
-Evaluations occur two times: at the midpoint of the program and at the end of the program after you submit your final work product. For the standard 12 week project your first evaluation will be at the end of 6 weeks and the end final evaluation will be after the 12th week of the coding period. For the small projects, the midterm will be after 4 weeks and the final work submission from the GSoC contributor will be after 8 weeks. The evaluations are your opportunity to evaluate your mentor and your mentoring organization's performance. This is also your mentor's opportunity to evaluate you.
+Evaluations happen twice during GSoC—at the midpoint and at the end of the program after you submit your final work product:
 
-The pass or fail decision from an evaluation should not come as a surprise. You and your mentor will already be communicating, and you should be discussing the quality of your code, your participation in the community and your progress on your project to that point. If you aren't getting this feedback, ask for it.
+* **Standard 12-week projects:** Midterm evaluation after week 6; final evaluation after week 12.
+* **Small projects:** Midterm evaluation after week 4; final work submission after week 8.
+
+Evaluations go both ways: you evaluate your mentor and organization, and your mentor evaluates you.
+
+Your pass or fail result should never be a surprise. Through regular check-ins, you and your mentor should already be discussing your code quality, community participation, and progress. If you aren't getting that feedback, ask for it.
 
 ## How Evaluations Work
 
-Evaluations are a survey that both you and your mentor fill in during the evaluation period. Google publishes the evaluation questions for both students and mentors in advance.
+Evaluations are short surveys (about 10–15 minutes) completed by both you and your mentor through the same GSoC web app where you submitted your proposal. Google publishes the questions for GSoC contributors and mentors in advance. Questions focus on your project scope and your interactions with your mentor and community. After the evaluation window closes, you, your mentor, and your org admins receive an email with your pass/fail result.
 
-Evaluations are administered via the webapp you used to submit your project proposal at the start of the term. Evaluations will take about 10-15 minutes to complete. The questions focus on the scope of your project, the quality of your interactions with your mentor and your community. You, your mentor, and org admins will receive an email after the evaluation window closes that tells you whether you've passed.
+Each question clearly notes who can see your response. Most answers are visible only to Google program administrators, while a few clearly labeled questions are shared with your org admins so they can verify mentors are supporting you. In rare cases—such as when an evaluation indicates a contributor should fail—Google program administrators may share relevant details with you and your mentor.
 
-Your evaluations have multiple questions on them that are clearly marked who can view the answers. In most cases only Google program administrators can see your responses. There are a few clearly labeled questions that the organization administrators of your organization can see to help them understand if the mentors are fulfilling their roles and responsibilities to you. In very rare cases, Google's program administrators may need to share some details of evaluations with you and your mentor. This may happen, for example, when evaluations indicate a payment should not be made (a GSoC contributor should be failed).
-
-You are encouraged to complete both evaluations but you are only required to complete the final evaluation. If you do not complete the final evaluation which also includes your link to your work product you will fail the program. Failing an evaluation means you are immediately removed from the GSoC program without receiving a stipend.
+You are encouraged to complete both evaluations, and you are **required** to complete the final evaluation (including the link to your work product). Skipping the final evaluation results in an automatic fail, immediate removal from GSoC, and no stipend.
 
 ## Final Evaluations and Work Product Submission
 
-At the end of the Google Summer of Code term you are required to provide a link to the work you created during your current GSoC participation, in addition to your evaluation. Essentially the target of the link should contain a short description of what work was done, what code got merged, what code didn't get merged, and what's left to do.
+With your final evaluation, you must submit a link to the work you created during GSoC. That page should briefly summarize:
 
-Depending on what portions of code are included in the scope of your project, you may need to submit diffs between code that you've written and others have written, or even include an entire branch of the code base. Discuss this with your mentor and your community and use your best judgement.
+* What work you completed.
+* What code was merged.
+* What code was not merged.
+* What remains to be done.
 
-## Payments - Be Patient
+Depending on your project's scope, you may link to diffs of your changes or to an entire branch of the codebase. Discuss the best format with your mentor and community and use your best judgment.
 
-Successful completion of your evaluations triggers the payments to your Payoneer account. This can take a few business days to process. Please be patient.
+## Payments — Be Patient
+
+Passing each evaluation triggers a payment to your Payoneer account. Payments can take a few business days to process, so please be patient.
