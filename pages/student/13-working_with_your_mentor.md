@@ -12,6 +12,8 @@ Once your project is accepted you are assigned a primary mentor and potentially 
 
 The community bonding period is the essential period of the program when you work out further details of your project plan, schedule regular upcoming meetings with your mentor, get your development environment set up and start to engage with the project's open source community. This is the time to work with your mentor on setting expectations for your interactions and how your progress is measured during the GSoC program. Hopefully, you have already participated in many discussions with your mentor, clarifying the project and expectations during the application period, but now is the time to finalize your plans.
 
+You must be actively involved with your mentors and fully engaged during the Community Bonding period to be able to start the coding period. Mentors can remove GSoC contributors who blow off the Community Bonding period.
+
 ## Staying on Track
 
 Ideally, you have already worked with your mentor to layout a clear schedule for regular meetings, reports, code check-ins and any planned time off. If you haven't, *do this now!*
