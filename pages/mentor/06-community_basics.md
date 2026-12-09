@@ -6,22 +6,22 @@ permalink: mentor/community-basics.html
 sidebar: mentor_sidebar
 ---
 
-Your community is the collection of people who work on or with your project. Helping your GSoC contributor become familiar with those people makes them a more effective contributor during GSoC and helps to make them feel part of your community, which encourages involvement after their GSoC project is completed.
+Your community is the group of people who build and use your project. Introducing your GSoC contributor to these people helps them work more effectively during GSoC and feel like part of the community, making them more likely to stay involved after the program ends.
 
 ## Set the Tone
 
-As a mentor, you can really help to set the tone for your GSoC contributor's initial experiences by facilitating community. Encourage your GSoC contributor to introduce themselves on mailing lists and chat, and invite comments on their proposal. If your project maintains biographical information on contributors, ask your GSoC contributor to read through this information, and spend some time talking with your student about the people with whom they may interact.
+As a mentor, you set the tone for your GSoC contributor's first impressions of your community. Encourage them to introduce themselves on your mailing lists and chat channels, and invite community feedback on their proposal. If your project maintains contributor bios, ask your contributor to read through them, and take time to tell them about the people they will interact with.
 
-Once a GSoC contributor has a feeling for who's who in the community, they are more likely to communicate and seek advice from others. This increases their chances of getting issues resolved more quickly and effectively than if they relied on only their mentor for help.
+Once GSoC contributors know who's who in the community, they are more likely to reach out and ask others for advice. This helps them resolve issues faster and more effectively than relying only on their mentor.
 
 ## Encourage Questions
 
-Asking effective questions is a skill, not an innate talent. There are many resources for learning how to ask questions effectively, and Eric Raymond's classic [How to ask good questions](http://catb.org/~esr/faqs/smart-questions.html) is a great place for students to start.  Another useful resource is Simon Tatham's [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) which isn't explicitly about asking questions, but does cover aspects of effective communication about technical issues.
+Asking effective questions is a learned skill, not an innate talent. Eric Raymond's classic [How to ask good questions](http://catb.org/~esr/faqs/smart-questions.html) is a great starting point for GSoC contributors. Simon Tatham's [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) is also useful; while focused on bug reports, it covers key principles for communicating clearly about technical issues.
 
-Before your GSoC contributor asks a question, it's often helpful for them to take a minute to struggle with it and attempt to find the answer on their own. That extra effort often helps your GSoC contributor to solve their own problem. If not, it sharpens the question they ultimately ask.
+Encourage your GSoC contributor to spend a little time trying to find an answer on their own before asking. That effort often helps them solve the problem themselves—and even when it doesn't, it leads to a sharper, clearer question.
 
 ## Criticism Happens
 
-Discussion in open source communities can be very direct. People will often criticize the bad points of a patch or suggestion, but fail to praise what is good about it. Explain to the GSoC contributors that comments aren't meant to be critical of them as a person, but are aimed toward improving the patch or idea and the project in general. Making potential new contributors feel welcome in your community is also important outside of GSoC.
+Discussions in open source communities can be very direct. Reviewers often point out flaws in a patch or proposal without praising what works well. Explain to your GSoC contributors that critique is aimed at improving the patch, idea, and project—not at them personally. Making new contributors feel welcome benefits your community well beyond GSoC.
 
-**Pro Tip**: When you announce to the community that you're taking part in GSoC, make a point of explicitly asking people to make the GSoC contributors feel welcome.
+**Pro Tip**: When you announce your organization's participation in GSoC, explicitly ask community members to help make your GSoC contributors feel welcome.

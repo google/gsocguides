@@ -6,17 +6,17 @@ permalink: student/strategies-for-getting-your-code-committed.html
 sidebar: student_sidebar
 ---
 
-A key goal of GSoC is to produce useful code that is integrated into the code base of your community. Every organization has different standards for code submissions, but there are some general rules you can follow that will help make your code easier to integrate:
+A core goal of GSoC is writing useful code that gets merged into your community's codebase. Every organization sets its own submission standards, but these general practices make your code much easier to review and accept:
 
-* Follow the documentation guidelines. Some organizations have a policy that code must have some documentation before it can be committed.
-* Make sure the tests pass! You have tests, right?
-* Include lots of useful comments in your code. Comments make people happy.
-* Tests are sensitive to the versions of software, operating system and libraries you are using. It is a good idea to run your tests on a few of the most commonly used versions of libraries or prerequisites, if possible.
-* Document exactly what kind of environment you wrote the code in, and whether certain things may be dependent on your operating system or platform. For example: "This patch was tested on Linux x86 and OS X Intel, but may have some issues with FreeBSD"
-* Read through recent commits to the repository that you would like your code to be in. You will often learn about something relevant to your code, such as a macro that makes your life easier or a special trick for avoiding bugs.
-* Commit often. You can always maintain a local branch of the code to which you keep committing regularly. This keeps you from losing work; it also gives you something concrete to show your mentor and get feedback on.
-* Take the feedback on your code positively. Appreciate the comments and suggestions you receive and use them for your next commit. It certainly helps you write better code and grow as a developer.
+* **Follow documentation guidelines.** Some organizations require documentation before code can be committed.
+* **Make sure all tests pass.** (And make sure you have written tests!)
+* **Write helpful comments.** Clear comments make your code easier for reviewers and future maintainers to understand.
+* **Test across common dependencies.** Because tests can depend on software, OS, and library versions, run them against commonly used library and prerequisite versions when possible.
+* **Document your test environment.** Note your OS and platform and call out any known limitations—for example: "This patch was tested on Linux x86 and OS X Intel, but may have some issues with FreeBSD."
+* **Read recent commits.** Reviewing recent changes in the target repository often reveals helpful macros, conventions, or pitfalls to avoid.
+* **Commit often.** Keep a local branch and commit regularly so you don't lose work and always have concrete progress to show your mentor for feedback.
+* **Welcome code review feedback.** Take suggestions positively and apply them to your next commit—it's one of the best ways to grow as a developer.
 
-There's something really satisfying and fulfilling about getting your code accepted and seeing it used by many others. Getting your code submitted is your first step towards achieving that accomplishment! More importantly, it helps you in honing your skills as a great developer and contributor.
+Seeing your code accepted and used by others is deeply rewarding, and submitting clean changes is the first step toward becoming a stronger developer and contributor.
 
-**Pro Tip**: You can also ask other GSoC contributors to review your code for you and give you feedback. Use other students in your community and the GSoC program as a resource.
+**Pro Tip:** Ask fellow GSoC contributors to review your code as well. Other contributors in your community and across GSoC are a great resource for feedback.

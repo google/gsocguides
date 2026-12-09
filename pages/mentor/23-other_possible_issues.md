@@ -6,20 +6,20 @@ permalink: mentor/other-possible-issues.html
 sidebar: mentor_sidebar
 ---
 
-Here are some things that might go wrong during the program, and how you can handle them.
+Even with careful planning, unexpected problems can arise during GSoC. Here is how to handle two of the most common issues.
 
-**Issue: Things just don't work out for a mentor.**
+## When a Mentor Can No Longer Participate
 
-**Solution: Call for backup.**
+**Solution: Call for backup.** Life happens—sometimes a mentor suddenly has less free time than expected or becomes unreachable. Before the program begins, put a backup plan in place for mentor absences.
 
-Sometimes "life" happens and things don't go according to plan. It is best to come up with a plan at the beginning of the summer to deal with a mentor that suddenly doesn't have as much free time as they thought they would, or even worse, a mentor that goes missing.
+Assigning additional mentors to each GSoC contributor is one of the best ways to cover for an unavailable primary mentor. Google does not enforce a policy on backup mentors, so it is up to you as the org admin to arrange them—the earlier, the better.
 
-Having additional mentors assigned to each GSoC contributor is a very good idea, and helps with situations where the primary mentor is not available. Google does not have a policy on additional mentors, so this is something that an org admin needs to decide to have--the earlier the better.
+## When Communication Breaks Down
 
-**Issue: Communication between participants breaks down.**
+**Solution: Step in and restart it.** Prevention starts before coding begins: agree with your mentors on a regular communication cadence with GSoC contributors and with each other. This should be at least once a week—otherwise, several weeks can slip by before anyone realizes the project timeline is off track.
 
-**Solution: Stage an intervention**
+If communication still breaks down, intervene directly:
 
-First off, it is important to create a schedule for communication before coding begins. The org admin and mentors should agree on a frequency of communication that is appropriate for communicating with GSoC contributors and each other. This should be at least once per week, because it is very easy to let a few weeks slip by and then realize that the timeline for the project is nearly impossible to follow.
-
-If, in spite of all your best efforts, you have to deal with a communication breakdown, you will need to step in and restart communication yourself. Meet separately with the parties using the most personal medium available, and then make sure they meet with each other. Reestablish a regular schedule of communication, and find a way to monitor it.
+* Meet separately with each person using the most direct, personal medium available.
+* Bring them back together for a joint conversation.
+* Re-establish a regular communication schedule and set up a way to monitor it.

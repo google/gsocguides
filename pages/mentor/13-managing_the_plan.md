@@ -6,48 +6,39 @@ permalink: mentor/managing-the-plan.html
 sidebar: mentor_sidebar
 ---
 
-The GSoC contributor and organization application process to GSoC helps all participants think about how to run the Google Summer of Code at a community level. One important tool is the creation of a strategic plan. The phrase "project plan" frequently elicits a Pavlovian response of groans, shrieks and malaise in techies. An even more severe reaction has been observed in open source communities.  So let's talk about a "strategic plan" instead, and how it can help your GSoC contributor be successful.
+The GSoC application process helps contributors and organizations plan at a community level, starting with a strategic plan. The phrase "project plan" often makes developers—especially in open source communities—groan. So let's call it a "strategic plan" instead and look at how it helps your GSoC contributor succeed.
 
 ## Creating a Strategic Plan
 
-The GSoC application process assists in developing a good preliminary outline of a strategic plan for the GSoC contributor's accepted project. To increase the probability of program success you should spend time with your GSoC contributor, and your development community, refining the plan developed in the application period. This can be done during the community bonding period.
+The application proposal gives you a good starting outline. During the community bonding period, work with your GSoC contributor and development community to refine it into a clear strategic plan.
 
-Please note that even though you and your GSoC contributor can decide to change the project from what was originally proposed, **both** of you need to agree on the change. It is important to make sure that the GSoC contributor has the appropriate background knowledge for the new changes. GSoC contributors will be able to edit their project title and abstract until the coding officially begins. And new in 2027, Org Admins can also change the proposal title (requested to help them sort proposals, especially helpful for umbrella orgs).
+You and your GSoC contributor may change the project from what was originally proposed, as long as **both** of you agree and the contributor has the background knowledge needed for the changes. GSoC contributors can edit their project title and abstract until coding officially begins. Starting in 2027, Org Admins can also edit the proposal title to help sort and organize proposals (especially useful for umbrella organizations).
 
 A good strategic plan includes:
 
-**A high-level design document**: Think about the architecture and design of the new feature or enhancements that you are making to your community's project. Take some time to teach your GSoC contributor to think about usability by writing a few quick use cases and scenarios, and consider the introduction of any new dependencies.
-
-**Progressive milestones that build on the previous work**: At the completion of each milestone you and your GSoC contributor should take the opportunity to celebrate the accomplishment and reflect upon it. Using progressive milestones also gives you a good measure of how far you have come, which can be very useful during periods of frustration. Additionally, if you don't reach all of the final goals of the project, you will have tangible achievements to point to when reviewing progress with your GSoC contributor. Reinforcement of a GSoC contributor's tangible accomplishments encourages them to stick around and helps to create life-time contributors.
-
-**Target completion dates for each milestone**: In reality, completion dates are going to move. Nonetheless, a target date gives you a time frame for closure and helps control "scope creep". Coach your GSoC contributors in how to recognize that a milestone is going to be missed, and to notify the project participants before the dates passes.
-
-**Tasks associated with each milestone**: Because your milestones are most likely going to be chunks of code, each milestone needs to include both testing and documentation around that particular "chunk." This approach helps guarantee that you and your GSoC contributor don't end up with a pile of code that hasn't been tested or documented at the end of GSoC.
+* **A high-level design document**: Outline the architecture and design of the new feature or enhancement. Help your GSoC contributor think about usability by writing a few quick use cases and scenarios, and evaluate any new dependencies.
+* **Progressive milestones that build on previous work**: Celebrate and reflect after each milestone. Progressive milestones show how far you have come—a big help during frustrating periods—and ensure you still have tangible achievements even if you don't reach every final goal. Recognizing tangible progress encourages contributors to stick around for the long term.
+* **Target completion dates for each milestone**: Dates will inevitably shift, but target dates create momentum and help control scope creep. Coach your GSoC contributor to spot when a milestone will slip and notify the team *before* the date passes.
+* **Tasks for each milestone**: Since most milestones deliver chunks of code, include testing and documentation in every milestone. That prevents ending GSoC with untested, undocumented code.
 
 ## Following the Plan
 
-After you create a strategic plan, you actually need to follow it. Some ways you can use your strategic plan to stay on track are:
+Once you have a strategic plan, use it actively to stay on track:
 
-**Collect regular status reports**: Status reports are an important communication tool. They are also important in making sure that time-line slippages and scope creep are addressed in a proactive manner. You do not want to find out two weeks after a milestone due date that your GSoC contributor has slipped the date because they have been unable to solve a simple problem.
-
-**Check off associated milestone tasks**: Find a way to keep track of tasks, and then indicate when they are completed. This can be as simple as keeping an informal to-do list in that is referenced in weekly status reports. You can also use the project management software that the rest of your organization uses. Do what works best within your community, but make sure you do something.
-
-**Set an expectation of prior notification of missed deadlines**: Your GSoC contributor is going to miss project deadlines. Make sure that they understand that it is important to notify you of the missed deadline well in advance. Understanding how long something is going to take to complete is a valuable skill, but it is one that is learned through ongoing evaluation.
-
-**If your GSoC contributor misses a deadline, make sure you discuss why**: Helping your GSoC contributor understand where they become bogged down or stuck helps with future strategic plan development. Remember that you are cultivating a long-time contributor.
-
-**Be a good example**: If you, the mentor, need to miss a deadline, make sure you communicate this to your GSoC contributor well in advance.
+* **Collect regular status reports**: Regular updates keep communication flowing and let you catch timeline slippage and scope creep early. You don't want to learn two weeks past a deadline that your contributor got stuck on a simple problem.
+* **Track and check off tasks**: Keep visible track of completed tasks—whether in an informal to-do list referenced in weekly status reports or in your organization's project management tool. Use whatever fits your community, just make sure you track progress consistently.
+* **Expect early notice of missed deadlines**: Your GSoC contributor *will* miss deadlines. Make sure they know to tell you well in advance. Estimating time accurately is a skill learned through ongoing feedback.
+* **Discuss why deadlines slip**: When a deadline is missed, talk through where your contributor got stuck. This improves future planning and helps cultivate a lifetime contributor.
+* **Set a good example**: If you, as a mentor, need to miss a deadline, notify your GSoC contributor well in advance.
 
 ## Delivering Feedback
 
-Throughout the project you should be delivering effective feedback to your GSoC contributor about their code, communication, and documentation.
+Give clear, ongoing feedback on your GSoC contributor's code, communication, and documentation throughout the project:
 
-**Deliver feedback early**: Don't wait until several issues have come up, or until your GSoC contributor has impressed you multiple times with their efficiency. Let them know right away what you think about their work.
+* **Deliver feedback early**: Don't wait for multiple issues—or multiple great results—to pile up. Let your contributor know right away how they are doing.
+* **Give positive feedback**: Open source communities can be stingy with praise. When your contributor hits a deadline—and especially when they exceed expectations—tell them! Early praise motivates far better than late criticism.
+* **Be honest, but kind**: Put yourself in your contributor's shoes and frame constructive criticism positively. Deliver personal feedback (e.g., email tone, timeliness, or other non-code issues) privately rather than in public forums. When in doubt, ask experienced mentors or your Org Admin for advice.
 
-**Make a point to give positive feedback**: The open source community parcels out compliments all too frugally. When a GSoC contributor completes a task on time, and especially when they exceed your expectations, let them know! Early praise is a far better motivator than late criticism.
+**Pro Tip**: Don't let writing the design document take over the whole project. Set a firm completion date for the strategic plan and add a "Start of Coding" milestone.
 
-**Don't avoid critique, but don't be a jerk**: Try to put yourself in your GSoC contributor's shoes, and consider how you might want to hear constructive criticism. Phrase suggestions positively.  If criticism is personal in nature (i.e. tone of an email, timeliness or other non-code issues), deliver it in private rather than in a public forum. When in doubt, ask for advice from more experienced mentors or from your organization's administrator.
-
-**Pro Tip**: Don't let the development of your design document become your GSoC project. It's useful to set a date for completion of your strategic plan and add a "Start of Coding" milestone.
-
-**Don't Be That Person**: Don't be overly-critical of date slippage. It happens. Fanatical adherence to dates does not lead to successful project completion, nor does it make your GSoC contributor feel excited to contribute to your community long-term.
+**Don't Be That Person**: Don't be overly critical of schedule slippage—it happens. Rigid obsession with dates rarely produces better results and won't inspire your GSoC contributor to stay in your community long-term.

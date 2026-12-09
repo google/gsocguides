@@ -6,62 +6,59 @@ permalink: student/communication-best-practices.html
 sidebar: student_sidebar
 ---
 
-One of the best things about GSoC is the group of individuals from diverse cultures and different open source organizations that participate each year. This also means that you cannot make any assumptions about communication. Specifically:
+One of the best parts of GSoC is working with people from diverse cultures and open source organizations around the world. Because norms vary so widely, never make assumptions about how to communicate.
 
-Issues we see interested contributors do that will irritate your mentors and community very quickly (and likely result in you not being accepted into the org):
+## Common Mistakes to Avoid
 
-* Never submit pull requests without first reading the org's Contributor Guidance instructions which likely ask you to introduce yourself to the community before ever submitting a pull request.
-* Never address a person with a gendered title (Sir, Mam, etc. unless the person has indicated that a certain title is acceptable). The best thing to do is just say 'Mentors', especially during the application period of the program when you may not know mentor's specific displaynames yet.
-* Never assume a person's gender based on display name, profile pic, etc.
-* Never reach out to mentors during the application period via social media like LinkedIn, etc. to get them to answer your questions if they haven't responded in a couple of days.
-* Don't expect instant answers. Remember you are working with volunteers.
-* One of the best ways to destroy your reputation early is to repeatedly ask questions on the chat channel or the mailing list that are covered in a FAQ or other types of documentation.
+These habits quickly frustrate mentors and communities—and can hurt your chances of being accepted:
 
-Remember...
+* **Submitting pull requests before reading the contributor guide.** Many organizations ask you to introduce yourself to the community before submitting any code.
+* **Using gendered titles.** Avoid "Sir," "Ma'am," or similar titles unless someone specifically asks for them. If you don't know mentors' names yet (especially during the application period), simply address them as "Mentors."
+* **Assuming someone's gender.** Never guess a person's gender from their display name or profile photo.
+* **Chasing mentors on social media.** During the application period, do not contact mentors on platforms like LinkedIn if they haven't replied for a couple of days.
+* **Expecting instant replies.** Remember that mentors are volunteers with other commitments.
+* **Asking questions already answered in the docs.** Repeatedly asking questions covered in the FAQ or project documentation is one of the fastest ways to hurt your reputation early on.
 
-* Respect the mentors, org admin, other GSoC applicants and the org's community members. Respect everyone equally regardless of their gender.
-* Always read the [Program Rules](https://developers.google.com/open-source/gsoc/rules), [FAQ](https://developers.google.com/open-source/gsoc/faq) and this guide first!
-* Avoid humor when communicating with the entire GSoC community. It does not translate well to large groups and is likely to be misconstrued by someone.
-* Remember that other peoples' time is just as valuable as your own.
+## General Guidelines
+
+* Treat mentors, org admins, other GSoC applicants, and community members with equal respect regardless of gender.
+* Read the [Program Rules](https://developers.google.com/open-source/gsoc/rules), [FAQ](https://developers.google.com/open-source/gsoc/faq), and this guide first.
+* Avoid humor when messaging the entire GSoC community—jokes rarely translate well across large, global groups and are easily misunderstood.
+* Respect other people's time as much as your own.
 
 ## How to Use a Mailing List
 
-Every community uses mailing lists differently. It is extremely important that you spend some time understanding how to participate in a way that is acceptable to the community. Read the mailing list archives, observe for awhile first and be sure to inquire about and read any codes of conduct or guidelines before you post.
+Every community uses mailing lists differently. Before posting, read the archives, observe discussions for a while, and check any codes of conduct or posting guidelines.
 
-Some specific guidelines that should apply across communities:
+These general rules apply across most communities:
 
-* Follow the mailing list posting style. Do people top or bottom post? Follow the norm.
-* Keep your posts on-topic. Avoid tangents and posting "I know this is off-topic but..." type posts. If you have any doubt, email the moderator *before* you post.
-* Don't cross-post to multiple lists. Communicating well on mailing lists means knowing where and when to post items, if you have any doubts regarding what is appropriate, ask the moderator.
-* Never send community members unsolicited personal messages. Especially, if your content is along the lines of "the way you talk about code really turns me on." Inappropriate!
-* If you are offended by a response or post, walk-away. Do not respond when you are angry.
-* Avoid posting to the mailing list if you are significantly under the influence of anything that makes you behave out of your norm. Just like drunk-dialing is bad -- so is drunk emailing to your open source community mailing list.
-* Avoid profanity.
-* Don't post chain letters, marketing messages or other types of non-topical spam.
-* Always check the archives before re-posting your message. Lots of mail clients don't send you duplicates of your mailing lists posts. Check the archives before you re-send!
-* Always read the entire thread before replying. Seriously, read every message in a thread first!
-* Don't use the mailing list as your own personal Google. Take the time to research the question first. Check the archives, search the project documentation first, Google it yourself.
-* Don't begin or get involved in religious or political arguments.
-* Never proselytize on the mailing list.
-* Do your best to always assume the best of the poster. We all have bad days. Sometimes, a non-native speaker may appear to have an offensive "tone" in the post where no offense is meant.
-* Avoid unintentional "tone" in your postings. If you have any doubt read your message out loud or have someone else read your message before you post.
+* **Match the posting style.** Notice whether the list uses top-posting or bottom-posting and follow the norm.
+* **Stay on topic.** Avoid tangents and "I know this is off-topic, but..." emails. If in doubt, ask the moderator *before* posting.
+* **Don't cross-post.** Know which list fits your topic instead of emailing multiple lists at once. Ask a moderator if you're unsure.
+* **Never send unsolicited or inappropriate personal messages.** Keep all interactions professional and welcome.
+* **Don't reply in anger.** If a message offends you, step away and cool down before responding.
+* **Don't post while impaired.** Avoid emailing the list if you are under the influence of anything that affects your judgment.
+* **Avoid profanity.**
+* **No spam.** Never send chain letters, marketing messages, or off-topic promotions.
+* **Check the archives before resending.** Many email clients hide your own mailing list posts, so check the archive before assuming your message didn't go through.
+* **Read the entire thread before replying.** Seriously—read every message first.
+* **Search before asking.** Check the archives, project documentation, and a search engine before using the list to answer basic questions.
+* **Avoid religious or political debates, and never proselytize.**
+* **Assume good intent.** Everyone has bad days, and non-native English speakers can unintentionally sound blunt when no offense is meant.
+* **Check your tone.** If you're unsure how your message sounds, read it aloud or ask someone else to review it before sending.
 
-## Like a bullhorn
+## Like a Bullhorn
 
-When you post to the GSoC contributor list you are essentially using a bullhorn to broadcast your words to 10,000 people across time zones and international boundaries. Use your bullhorn wisely, or it might be ripped from your hands by an unruly and angry mob, or by a responsible moderator.
+Posting to the GSoC contributor list is like speaking through a bullhorn to 10,000 people across time zones and borders. Use it wisely, or moderators—and an annoyed community—will quickly step in.
 
 ## How to Use IRC
 
-Many projects use IRC for real-time conversations. Often these IRC conversations appear very casual. It is always best to assume formality if you have any doubts about who may be listening or participating in the conversation.
+Many projects use IRC for real-time chat. Even when conversations look casual, err on the side of formality if you aren't sure who is reading.
 
-The Fedora Project has a great FAQ on how to use IRC. Read it!
+Read the [Fedora Project IRC FAQ](http://fedoraproject.org/wiki/Fedora_Channel_FAQ) for a solid introduction to IRC etiquette, and keep these tips in mind:
 
-<http://fedoraproject.org/wiki/Fedora_Channel_FAQ>
-
-Some additional guidelines:
-
-* Include your preferred name in your IRC signature information.
-* Never private-message (pm) someone that you don't know without first asking if it is OK in the public channel.
-* Read the topic before asking questions.
-* Stay on-topic for the channel.
-* Before asking questions in #gsoc - read the FAQ!
+* Include your preferred name in your IRC profile or signature.
+* Never private-message (PM) someone you don't know without asking in the public channel first.
+* Read the channel topic before asking questions.
+* Stay on topic for the channel.
+* Read the FAQ before asking questions in `#gsoc`.

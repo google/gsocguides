@@ -6,8 +6,16 @@ permalink: mentor/end-of-year-report.html
 sidebar: mentor_sidebar
 ---
 
-Phew! You made it. There may have been some rough spots along the way, perhaps even some failures, but you made it. Your work is *almost* done. It's time to take a look back and produce an End-of-Year Report. Make it fun and it'll be painless. Heck, people might even read it!
+Phew! You made it. There may have been rough spots along the way—maybe even a few failures—but you made it. Your work is *almost* done: it is time to look back and write an End-of-Year Report. Make it fun and it will be painless—people might even read it!
 
-The report should be written for a general audience, so include an introduction to your organization and your main goals. You might mention how many years you've participated in GSoC and the number of GSoC contributors you've mentored. Depending on how many projects you ran, you should highlight what they were about, how much code was written, and code integration plans. Were there any special events or face-to-face meetings over the summer? Any positive surprises?
+## What to Include
 
-In the end, the report is all about the GSoC contributors. Be sure to mention any blogs that were maintained by your GSoC contributors, and any public references to their work. Links to screenshots or video demonstrations are quite effective. Including GSoC contributor quotes is a fun way to represent not only their experience but also your organization, through the eyes of new contributors.
+Write your report for a general audience so readers outside your immediate project can follow along. Consider covering:
+
+* **Your organization:** a brief introduction, your main goals, how many years you have participated in GSoC, and how many contributors you have mentored
+* **Project highlights:** what your projects accomplished, how much code was written, and your plans for integrating that code
+* **Memorable moments:** any special events, in-person meetings, or positive surprises over the summer
+* **Contributor spotlights:** links to contributor blogs, public work, screenshots, and video demos
+* **Contributor quotes:** short quotes from your GSoC contributors sharing both their experience and what your organization looks like through a newcomer's eyes
+
+Above all, keep the report focused on your GSoC contributors and their achievements.

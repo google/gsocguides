@@ -6,26 +6,24 @@ permalink: mentor/community-bonding-period.html
 sidebar: mentor_sidebar
 ---
 
-The community bonding period is the 3 weeks between GSoC contributor acceptance and the start of coding date. This is a vital time to engage with your GSoC contributor and set them up for success. Feedback from some GSoC contributors in recent years has been that their mentors and organizations didn't do anything in the community bonding period and they didn't understand what they should have been doing. The Community Bonding Period is the organization's opportunity to set expectations and milestones, welcome the contributor to their community and give the GSoC contributor access to the tools they need to succeed during the coding period.
+The community bonding period spans the 3 weeks between GSoC contributor acceptance and the official start of coding. It is a vital time to welcome your GSoC contributor, set expectations and milestones, and give them the tools they need to succeed.
 
-Many orgs are not using the community bonding constructively - this is direct feedback from a number of GSoC contributors. Remember, the GSoC contributor is excited to start getting involved with your community, welcome them in immediately!
+Direct feedback from recent GSoC contributors shows that many organizations do not use this period constructively, leaving contributors unsure what to do. Remember, your contributor is excited to join your community—welcome them right away!
 
-Here are some of the goals of this period:
+## Goals for Community Bonding
 
-* Prepare GSoC contributors to immediately start writing code at the official start of coding.
-* Get GSoC contributor engaged socially in the project. GSoC contributors have given very positive feedback about orgs that have had welcome video calls with the community. Having all of your GSoC contributors and mentors on the same call is a big plus for everyone. And bonus if you have a previous GSoC contributor that is still active in your community join the call to briefly chat about their experience.
-* Provide time for GSoC contributors to learn about the development practices of the organization.
-* Ensure that GSoC contributors have a development environment set up. This includes getting set up with the project version control system and reading up on necessary documentation.
-* Further refine the strategic plan for project completion. Be sure to have solid requirements for both phases particularly the end of the first phase so there is no confusion between your expectations and the GSoC contributor's. Other milestones for the final phase can be adjusted by discussing with the GSoC contributor as needed.
-* This is a time for the GSoC contributor to get required forms filled out, such as the tax forms required by Google, any contributor license agreements, and any paperwork that your project requires.
-* It is okay for the GSoC contributor to start coding on their project during this time if the mentor, GSoC contributor and Org Admin agree. This is particularly useful when a GSoC contributor needs to take a break for finals or other life happenings.
+Use these three weeks to help your GSoC contributor complete key preliminary tasks:
 
-This period was added in 2007 to help GSoC contributors integrate with their development community and so encourage them to become lifetime contributors. New contributors to a project outside of GSoC often lurk in a project's chat channel and/or mailing lists for weeks or months before submitting their first patch. The community bonding period is an attempt to improve that experience.
+* **Engage socially**: Welcome contributors into the community. Organizations get great feedback when they host a welcome video call with all mentors and GSoC contributors—bonus points if an active past GSoC contributor joins to share their experience. Encourage contributors to connect with each other so they can support one another during coding.
+* **Set up the environment**: Make sure contributors have their development environment ready, version control configured, and essential documentation read so they can start coding on day one.
+* **Teach your workflow**: Introduce your organization's development practices and tools.
+* **Refine the strategic plan**: Agree on solid requirements for both phases—especially the end of the first phase—so expectations match. Final-phase milestones can be adjusted together later as needed.
+* **Complete paperwork**: Remind contributors to finish required forms, including Google tax forms, contributor license agreements, and any organization-specific paperwork.
+* **Assign light weekly activities**: Plan small weekly tasks that take only an hour or two to keep momentum going.
+* **Start coding early (optional)**: Contributors may begin coding during this period if the mentor, GSoC contributor, and Org Admin all agree. This helps if a contributor needs a break later for exams or other life events.
 
-Successful completion of your GSoC contributor's GSoC project depends a lot on the bonding period. Make sure that you and your GSoC contributor make good use of this time and make significant progress on preliminary tasks. The community bonding period is also a good chance for the GSoC contributors to start interacting with each other. Early connections can help the GSoC contributors support each other during coding.
+## Why It Matters
 
-Ideally GSoC contributors are ready to start writing code at the official start of coding, and are already engaged socially. During the community bonding period GSoC contributors are expected to learn about the development processes of their organization, ensure they have a development environment set up, get set up with the project version control system, read up on necessary documentation, and further refine the strategic plan for successful project completion.
+Google added the community bonding period in 2007 to help GSoC contributors integrate into their development communities and become lifetime contributors. Outside GSoC, newcomers often lurk in chat channels or mailing lists for weeks or months before submitting their first patch. Structured community bonding accelerates that process, and making good use of it directly improves the chances of a successful project.
 
-Plan weekly activities for your GSoC contributor that only take an hour or two.
-
-**Pro Tip**: GSoC contributors are meant to be "in good standing with their community" to continue in the program. If you don't hear anything at all from your accepted GSoC contributor during community bonding, or the GSoC contributor explicitly drops out, tell Google and the GSoC contributor will be removed from the program. Community involvement is essential to a successful GSoC and it has to start immediately after acceptance.
+**Pro Tip**: GSoC contributors must remain "in good standing with their community" to stay in the program. If you hear nothing from your accepted contributor during community bonding—or if they explicitly drop out—notify Google so they can be removed. Community involvement is essential to GSoC and starts immediately after acceptance.

@@ -6,42 +6,42 @@ permalink: student/what-does-community-mean.html
 sidebar: student_sidebar
 ---
 
-The word "community" gets thrown around a lot in open source. So what does it mean?
+The word "community" comes up a lot in open source. What does it actually mean?
 
-People involved with open source community have differing political, social, economic and ethnic backgrounds. They range from elementary school students to the older adults. They work across timezones, languages, and cultures.
+Open source communities bring together people from diverse political, social, economic, and ethnic backgrounds. Contributors range from elementary school students to older adults, working across time zones, languages, and cultures.
 
-Some developers may work on only a small part of the project codebase, while others know every line from memory. Communities also include people who may not work on the source code directly, such as graphic designers, testers, tech writers and community managers.
+Some developers focus on a small part of the codebase, while others know almost every line. Communities also rely on people who don't write source code directly, including graphic designers, testers, technical writers, and community managers.
 
-When talking about community, it helps to focus in on political and social structure. The project participants you talk to may or may not formally represent the project. Assume, unless otherwise stated, that people represent and speak only for themselves when you interact with them. However, identifying the leaders and the project structure can help you to better interact with all members of the project team.
+When interacting with a community, keep its social and political structure in mind. Unless someone says otherwise, assume they are speaking only for themselves rather than officially representing the project. Still, learning who the leaders are and how decisions get made will help you work effectively with everyone.
 
-## Community leadership structure
+## Community Leadership Structure
 
-Much of the authority in a project rests with those people who control the community code. At least, it starts there. Actual organization varies widely, but there are some common structures that may help you find your bearings.
+Authority in an open source project usually starts with the people who control the code. Structures vary widely, but most projects resemble one of three common models:
 
-**Benevolent dictator**
+### Benevolent Dictator
 
-Many projects start with a single developer. As time goes on, this person, often called a "Benevolent Dictator" maintains control of most or all commits to the core code, taking patches or branch pushes as they see fit. As more contributors are attracted to the project, the Benevolent Dictator may not do so much dictating, but is often guide for new folks. When there's conflict, the Benevolent Dictator usually makes the final call.
+Many projects start with a single developer who keeps control over most or all commits to the core codebase, accepting patches or pushes as they see fit. As more contributors join, this "Benevolent Dictator" often shifts toward guiding newcomers, but still makes the final call when conflicts arise.
 
-**Many committers, rough consensus**
+### Many Committers, Rough Consensus
 
-Some projects allow almost anyone to change their codebase. These groups are likely to give commit access to GSoC contributors as part of a project. When deciding which features to work on or what code is committed to the main code repo, decisions may be made by the group or left to a few trusted individuals. When there's conflict, majority approval may be requested before further action is taken.
+Some projects grant commit access broadly—often including GSoC contributors. Decisions about features and commits may be made by the group or deferred to a few trusted members, with majority approval used to resolve disagreements.
 
-Decisions are often made based on who has working code, rather than on a theoretical basis. Groups may not formally document how they make decisions. In this case, a little time spent with the group can help you learn the culture and how to work together. If you end up working with a group like this, your mentor will help you acclimate!
+In these communities, working code usually carries more weight than theoretical debate. Because decision-making norms aren't always written down, spending time with the group—with your mentor's help—is the best way to learn how things work.
 
-**Formal organization**
+### Formal Organization
 
-As groups grow in size, some kind of organization becomes necessary. The type of formal organization varies widely across social, cultural and political boundaries.  Some ways of organizing include:
+As communities grow, they often adopt formal structures that reflect their social, cultural, and legal context. Common examples include:
 
 * Electing a steering committee by a vote of developers.
 * Forming a non-profit organization or foundation.
 * Creating a for-profit business.
 * Joining an existing non-profit organization.
-* Formalizing the existing developer relationships by naming a group of committers the "core" decision makers.
+* Designating a group of committers as the "core" decision makers.
 
-These groups can have documented processes for assuming leadership roles, and may put more effort into non-code activity. Generally speaking, formal organizations have governing documents, and a clearly documented leadership group that changes from time to time.
+Formal organizations usually have governing documents, clear leadership roles that rotate over time, documented paths to leadership, and dedicated non-code efforts.
 
-## Community is people
+## Community Is People
 
-Apart from project leaders, open source projects tend to be full of independent, capable people who like to learn. Long-term collaboration tends to turn strangers into friends. Part of what people enjoy about open source development is that they have the opportunity to choose their colleagues. Developers often participate for fun, relaxation and friendship.
+Beyond leadership structures, open source communities are full of independent, capable people who love to learn. Long-term collaboration often turns strangers into friends. Many developers participate for fun, relaxation, and the chance to choose who they work with.
 
-When you're talking to a software community, realize that you're really just talking to people, albeit some of the most interesting people who create software. Enjoy the experience and be a good neighbor, and you'll almost always fit right in.
+Remember that when you interact with an open source community, you are simply talking to people who enjoy building software. Enjoy the experience and be a good neighbor, and you will almost always fit right in.

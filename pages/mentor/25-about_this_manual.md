@@ -6,19 +6,11 @@ permalink: mentor/about-this-guide
 sidebar: mentor_sidebar
 ---
 
-This guide was originally written during a Book Sprint sponsored by Google and
-facilitated by FLOSS Manuals. The manual was written in two days but the
-maintenance of the manual is an ongoing process to which you may wish to
-contribute. A second sprint occurred in 2010 to update the manual (adding the
-Org Admin section) and write the Students Guide ("Flipping Bits not
-Burgers"). Additional brief edits occurred February 2017 and November 2019 to update and reflect the
-new website and program changes. A more comprehensive edit occurred in November 2021 to reflect the
-changes for the upcoming 2022 program updates and the new webapp by the GSoC Program Administrator,
-Stephanie Taylor.
+This guide was originally written in two days during a 2009 Book Sprint sponsored by Google and facilitated by FLOSS Manuals, and maintaining it is an ongoing community effort. A second sprint in 2010 updated this guide (adding the Org Admin section) and produced the Student Guide ("Flipping Bits not Burgers"). Brief updates followed in February 2017 and November 2019 to reflect website and program changes. In November 2021, GSoC Program Administrator Stephanie Taylor led a comprehensive revision for the 2022 program updates and new web app.
 
 ## How to Contribute to This Guide
 
-Read the CONTRIBUTING file in the source repository.
+To contribute updates or fixes, read the `CONTRIBUTING` file in the source repository.
 
 ## About the Authors
 

@@ -6,54 +6,54 @@ permalink: student/am-i-good-enough.html
 sidebar: student_sidebar
 ---
 
-Do you have *some* programming experience and are comfortable in at least one or two programming languages? Then, yes, you are good enough! No, you don't need to be a Computer Science or IT major or have been coding for 5 years. Have experience programming but spend your time studying philosophy? Yes, you are good enough to be a GSoC contributor!
+Do you have *some* programming experience and feel comfortable in at least one or two programming languages? Then yes, you are good enough! You don't need to be a Computer Science or IT major, or have five years of coding experience. Studying philosophy, but know how to program? You can still be a GSoC contributor.
 
 "Although at first I was a little inexperienced in the world of mobile applications and a bit overwhelmed by the challenge, I can positively say that four months later I've gradually overcome all the obstacles. I had a great mentor, that's for sure!"
 
 Evelina Vrabie, Romania, Android Project - GSoC student
 
-Every project has a different criteria for selecting GSoC contributors and subsequently different skill level requirements. If you meet the below list of general skills you are likely to find a GSoC project to which you can feel comfortable applying:
+Every project sets its own selection criteria and skill requirements. If you have the general skills below, you can likely find a GSoC project that fits your level.
 
 ## The soft skills
 
-**You find out where to go for help with technical questions**
+### You know where to look for technical answers
 
-There are many available resources on the interwebs to go to for help with technical questions, knowing how to use a search engine to begin your search is very important.
+Many technical resources are available online. Knowing how to use a search engine to start troubleshooting on your own is essential.
 
-**You take and respond well to feedback**
+### You take and respond well to feedback
 
-The community developed software model relies heavily on constructive feedback and the willingness for each contributor to take that criticism and make the code better. You are going to be getting regular feedback from your mentor -- not all of it is going to be "this is great", "you are awesome." Learning from and graciously accepting feedback is a very important trait for a successful GSoC contributor.
+Open source development relies on constructive feedback and a willingness to use criticism to improve your code. Your mentor will give you regular feedback, and not all of it will be praise. Accepting feedback graciously and learning from it is key to succeeding in GSoC.
 
-**You can work independently**
+### You can work independently
 
-Since you'll be spending significant amounts of time working alone - not being afraid to face the unknown and start breaking down what may initially seem like insurmountable problems independently is important.
+You'll spend significant time working on your own. You need to feel comfortable facing unfamiliar problems and breaking big challenges into manageable steps.
 
-**You know when to ask questions**
+### You know when to ask questions
 
-Do you think you already know everything about everything in the world of open source programming?  Then you probably aren't good enough for GSoC!
+Think you already know everything about open source development? Then GSoC probably isn't right for you. Knowing when you need help—and being willing to ask—is essential.
 
-**You can communicate effectively**
+### You can communicate effectively
 
-Communication is key to GSoC. We will mention this many times in this guide. Being a successful GSoC contributor requires you to communicate with your mentor and the community regularly. Much of the time, the communication is via chat or email but you may also have weekly video chats with your mentor or community. If you are behind schedule or you are stuck on implementing something but have tried to find the answer to no avail, reach out to the community and your mentor, don't stay stuck.
+Communication is central to GSoC, and this guide emphasizes it often. You'll need to stay in regular contact with your mentor and community—mostly through chat and email, and sometimes via weekly video calls. If you fall behind schedule or get stuck after trying to solve a problem yourself, reach out to your mentor and the community instead of staying silent.
 
-## The technical stuff
+## The technical skills
 
-**You can install and configure software packages on your own**
+### You can install and configure software packages on your own
 
-If you don't know how to download and install packages on your own, you'll need to figure that out, stat.
+If you don't yet know how to download, install, and configure development packages independently, learn how to do so right away.
 
-**You have access to a functioning computer**
+### You have reliable access to a functioning computer
 
-If your computer regularly dies, or you don't have dedicated access to a computer you'll need to figure that out before you start your project. GSoC is a significant time commitment, don't expect an hour or two a day in an internet cafe to be enough!
+If your computer regularly crashes or you don't have dedicated access to one, solve that before your project begins. GSoC is a significant time commitment—an hour or two a day at an internet cafe won't be enough.
 
-**You've got experience using the programming language and operating system of the project**
+### You have experience with the project's language and operating system
 
-Depending on the project, the skills necessary will range from beginner to expert, but you do need some experience.  One of the great things about GSoC is that there is a large variety of organizations and projects to choose from. Chances are very good that you can find a project that meets you at your level, even if you are a beginner! If the project primarily uses Linux for development and distribution, then you need to be comfortable with basic Linux usage. Sometimes, you'll see projects looking to expand onto other platforms, in which case you may be able to bring in new expertise.
+Required skill levels range from beginner to expert depending on the project, but you do need some baseline experience. Because GSoC includes so many organizations and projects, you can usually find one that matches your level—even as a beginner. If a project develops and distributes primarily on Linux, you should be comfortable with basic Linux usage. Occasionally, projects want to expand to other platforms, where you may be able to bring expertise on a different OS.
 
-Every project has additional characteristics that they look for when selecting contributors and projects - however, if you meet the above basic criteria - chances are good that there are GSoC projects and organizations to which you can feel comfortable applying.
+## Check each organization's requirements
 
-**Pro Tip: Read the organization's requirements or skills they are looking for in potential GSoC Contributors**
+Every project also looks for specific qualities beyond these basics. Before applying, carefully read what skills and prerequisites an organization expects from prospective GSoC contributors.
 
-Be aware that some requirements are likely to be firm and you must meet those requirements for the organization to consider your application. For example, many organizations require potential GSoC contributors to have a chat with someone in the community about your idea before submitting your proposal or to do some sort of a technical task. More complicated projects will likely require familiarity with particular programming languages, processes or techniques. It is also possible some organizations may be looking for students who are earlier in their development, while other organizations may be looking for applicants more advanced in their skills.
+Some requirements are firm and mandatory for your application to be considered—for example, discussing your idea with someone in the community before submitting your proposal, completing a small technical task, or knowing specific programming languages, processes, or techniques. Some organizations look for contributors earlier in their development, while others seek more advanced applicants.
 
-However, some of the requirements may be less stringent and could be things you can learn quickly, just be sure to mention that you are working on these skills, etc.
+Other requirements may be flexible if you can learn them quickly. If you are still building a secondary skill, be upfront about it and mention what you're doing to learn it.

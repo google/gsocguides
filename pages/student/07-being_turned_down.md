@@ -6,58 +6,54 @@ permalink: student/being-turned-down.html
 sidebar: student_sidebar
 ---
 
-You've done your homework, found an exciting project, and you've written the best proposal you could. And you didn't get into GSoC.
+You did your research, found an exciting project, and wrote the best proposal you could—and you still didn't get into GSoC.
 
-Don't despair! The beauty of engaging in the GSoC process is that you're learning about groups of people that extend beyond just GSoC. Making contact with potential mentors and a software community sets the stage for future opportunities for participating in community-developed open source software projects.
+Don't despair. Engaging in the GSoC process introduces you to open source communities that extend far beyond the program. Connecting with mentors and contributors sets the stage for future open source opportunities.
 
 ## What to do now?
 
-First, don't take it personally. Just like when you apply for a job, there are reasons why you might not get in, some that have nothing to do with you. Mentors may not be available, the organization may not have enough space for your project or it may just not be the right time for your proposal.
+First, don't take it personally. Just like with job applications, rejection often has nothing to do with you—mentors may not be available, the organization may have limited slots, or it may simply not be the right time for your proposal.
 
-So, where to go from here? There are several strategies you can consider to go forward positively.
+Here are several constructive ways to move forward:
 
-**Ask for feedback on your proposal**
+### Ask for feedback on your proposal
 
-Just like in job interviews, gathering information about why your proposal wasn't accepted is a great thing to do to improve your next application. Some example questions to politely ask if your proposal is turned down include:
+As with job interviews, learning why your proposal wasn't accepted helps you improve for next time. You can politely ask questions such as:
 
-* Was there a mismatch with my skills and the project requirements? If so, what skill areas can I work on to be better qualified next year?
+* Was there a mismatch between my skills and the project requirements? If so, what skill areas should I work on before next year?
 * Did I engage enough with the community during the application process?
-* Do you have any suggestions on how to improve my pre-application communication?
-* Was my project plan clear?  Do you have any suggestions on how I can better communicate my ideas via the project plan next year?
+* Do you have suggestions for improving my pre-application communication?
+* Was my project plan clear, and how can I communicate my ideas better next year?
 
-Following up and getting more information about what you might be able to do differently next time is a great pathway to success.
+Keep in mind that some organizations receive over 100 proposals and may not be able to give individual feedback. Still, it's okay to ask politely—even brief feedback can help you succeed next time.
 
-Keep in mind some organizations receive over 100 proposals so they may not be able to give direct feedback to you but it is okay to politely ask for it - even short feedback can be helpful.
+### Approach the organization about doing the project anyway
 
-**Approach an organization about doing the project anyway**
+If you're motivated to forge ahead without a GSoC stipend, the community may still be eager for your project. Reach out to the organization admins or mentors you spoke with about contributing anyway. You might work on a smaller piece of your idea over a longer timeline, or find another project that fits well.
 
-For those GSoC contributors with the drive to forge ahead without GSoC financial support, you may find that a community really is interested in your project anyway. Don't be afraid to approach your community, GSoC org admin or mentors you communicated with about future contribution.
-
-Perhaps you can work on a smaller portion of your idea over a longer period of time on your own, or find another project better suited.
-
-Some successful GSoC contributors have even found business sponsorship of their work later on.
+Some contributors have even found business sponsorship for their open source work later on.
 
 "This story is about how after about one year and half I became a Linux Kernel Maintainer [of] the Bluetooth Subsystem. On the 2009's GSoC, I worked in important new feature in the kernel side of the Bluetooth stack. The work was too big and I wasn't able to finish it, then after some months a big company hired the company I worked with to have me finish that work. [Now] all work is merged in the Linux tree."
 
 Gustavo Padovan, BlueZ, GSoC Student
 
-**Stay connected**
+### Stay connected
 
-If you've already invested time and energy getting to know a community, stay involved! Subscribe to relevant mailing lists, participate in chat channels, or fix small bugs that you have time for.
+If you've already invested time getting to know a community, stay involved. Subscribe to mailing lists, participate in chat channels, or fix small bugs when you have time.
 
-There are also many non-code ways you can contribute to software. If you're interested in documentation, graphic design, release testing, public relations or marketing, most projects welcome contributions in these areas. Taking on small non-code projects can be a great way to stay connected and build a reputation in a community.
+You can also contribute beyond code. Most projects welcome help with documentation, graphic design, release testing, public relations, or marketing. Taking on small non-code tasks is a great way to stay connected and build a reputation in the community.
 
-**Try a new organization**
+### Try a new organization
 
-Maybe that project wasn't the right fit! Part of selecting a project is selecting a community that works with you. (Also see the chapter on "What does community mean")
+Maybe that project simply wasn't the right fit. Choosing a project also means finding a community that works well with you (see also the chapter on "What does community mean").
 
 "I had a look and approached many organizations, and finally decided to hook up with Sakai Foundation. The mentors and the people I interacted with from the community really encouraged me and I felt very comfortable with their coding practices [and] the programming languages."
 
 Ashish Mittal, Sakai Foundation, GSoC Student
 
-**Keep trying**
+### Keep trying
 
-Just keep trying. The next proposal just might be accepted...
+Don't give up—your next proposal might be the one that gets accepted.
 
 "*Never* give up. It took me 3 years and 12 proposals to finally get into the program. If none of your proposals gets accepted, sit back and relax. You have a whole year ahead to improve your role with the open-source community by writing more code."
 

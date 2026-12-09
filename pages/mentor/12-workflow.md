@@ -6,27 +6,27 @@ permalink: mentor/workflow.html
 sidebar: mentor_sidebar
 ---
 
-Make sure that your GSoC contributor is familiar with the workflow of your community as early as possible. Learning the toolchain a project uses, such as libraries, version control systems and bugtrackers, is high priority. Workflow also encompasses code review, talking with other developers about which algorithm is best for the problem at hand and other meta-questions about how to best get from specification to implemented solution.
+Help your GSoC contributor learn your community's workflow as early as possible. Priority number one is your toolchain—libraries, version control systems, and bug trackers. Workflow also covers code review, discussing algorithm choices with other developers, and how your team moves from a specification to a working solution.
 
-The best kind of workflows for the GSoC projects are iterative. That means that small, quantifiable goals are defined and then acted upon. For instance, an example of an iterative workflow is:
+Iterative workflows work best for GSoC projects because they break work into small, measurable goals. For example, a Test Driven Development (TDD) workflow repeats these steps for each new feature:
 
-* Write a test that demonstrates what feature will be added.
-* Run the test to verify that it fails in the way you think it should.
-* If it fails in an unexpected way, your test may be wrong. This is a great time to ask your mentor for guidance.
-* If it passes, you are done! You just added test coverage to an already existing feature, and that is great!
-* Add the feature (also known as "a simple matter of programming").
+* Write a test that demonstrates the feature you plan to add.
+* Run the test to confirm it fails in the expected way.
+* If it fails unexpectedly, your test may be wrong—a great time to ask your mentor for guidance.
+* If it passes, you're done! You just added test coverage for an existing feature.
+* Implement the feature.
 * Run the test to verify that it passes.
-* Write documentation about your feature.
-* Rejoice appropriately.
+* Write documentation for the feature.
+* Celebrate your progress.
 
-This iterative workflow is known as Test Driven Development (TDD). This workflow gets applied to each feature that will be implemented, so a TDD workflow will consist of many cycles of the above steps, each for a different feature. The polar opposite of this workflow looks something like this:
+The opposite approach looks like this:
 
-* Write code the first 1/3rd of the summer
-* Write tests the next 1/3rd of the summer
-* Write documentation for the last 1/3rd of the summer
+* Spend the first third of the coding period writing code.
+* Spend the second third writing tests.
+* Spend the final third writing documentation.
 
-This is almost always doomed to failure, since people are always optimistic about time estimates for completing something. Sometimes you must debug a weird issue. You can't predict how long it might take to resolve the issue. What usually happens in this workflow is that the code gets written, but takes longer, half the tests get written and no documentation is written because the GSoC contributors have run out of time.
+This approach almost always fails because time estimates are naturally optimistic. Unexpected bugs take unpredictable time to debug, so coding runs long, only half the tests get written, and documentation gets skipped when time runs out.
 
-Take an approach which produces usable code even if parts of your plan fail, or are never attempted. Be humble and flexible about your development model. The GSoC contributor may teach you something!
+Choose a workflow that produces usable code even if later parts of the plan fail or are cut. Stay humble and flexible about your development process—your GSoC contributor might teach you something new!
 
-**Pro Tip**: Progressive milestones may allow code to be merged progressively.
+**Pro Tip**: Progressive milestones let you merge code progressively throughout the project.

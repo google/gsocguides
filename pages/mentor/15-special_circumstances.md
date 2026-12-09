@@ -6,30 +6,25 @@ permalink: mentor/special_circumstances.html
 sidebar: mentor_sidebar
 ---
 
-GSoC participants, being human, will sometimes get sick or have something come
-up in their life (i.e. death in the family) during GSoC and this can affect
-their performance. A GSoC contributor's (or mentor's) health is more important than a
-GSoC project.
+GSoC participants are human—illness or major life events (e.g., a death in the family) can happen during GSoC and affect performance. A GSoC contributor's (or mentor's) health always comes before a GSoC project.
 
-Do's:
+## Do
 
-+ Encourage the participant to focus on their health concerns as their priority.
-+ Provide reasonable accommodations and understanding.
-+ Remember that Org Admins can extend a project length so if this is a situation that the person can likely recover from in a few weeks then you can extend the project by 2, 4, 6 or up to 10 additional weeks (maximum project length of 22 weeks for medium and large size projects).
+* Encourage the participant to prioritize their health and well-being.
+* Show understanding and offer reasonable accommodations.
+* Remember that Org Admins can extend medium and large projects by 2, 4, 6, or up to 10 additional weeks (for a maximum project length of 22 weeks) if the contributor can likely recover in a few weeks.
 
-Dont's:
+## Don't
 
-+ Pry into the details of the situation. It's none of your business.
-+ Ask for a doctor's note or proof.
-+ Make promises about extensions outside the normal GSoC dates. With the extensions now available, the max of 22 weeks should be more than enough if you and your org choose to allow the GSoC contributor to extend their final deadline.
-+ Require GSoC contributors to withdraw. This is their choice.
+* Pry into personal details—it is none of your business.
+* Ask for a doctor's note or proof.
+* Promise extensions beyond official GSoC dates. If you and your organization choose to extend a final deadline, the 22-week maximum should be plenty.
+* Pressure or require GSoC contributors to withdraw—that decision is theirs.
 
-When evaluating GSoC contributors, be cognizant of the amount of time they have put in.
-A GSoC contributor who has produced good work for most of an evaluation period may be
-passed. A GSoC contributor who has only spent a few days working shouldn't be passed. If
-a GSoC contributor needs to take a week off, that shouldn't be an automatic fail.
-Evaluate the big picture. GSoC contributors should only be passed for work they've
-already done, not work they might do. Failing a GSoC contributor who has a special
-circumstance isn't easy, but might be the right thing to do.
+## Evaluating Under Special Circumstances
 
-Note: GSoC contributors must still complete their final evaluation in order to be passed.
+Consider how much work the GSoC contributor has actually completed. Someone who produced good work for most of the evaluation period may pass, and taking a week off should not be an automatic fail. However, someone who only worked for a few days should not pass.
+
+Look at the big picture, and pass GSoC contributors only for work they have *already* done—never for work they might do later. Failing a contributor facing a difficult personal situation is never easy, but sometimes it is the right decision.
+
+**Note**: GSoC contributors must still submit their final evaluation to pass.
