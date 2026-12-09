@@ -6,25 +6,23 @@ permalink: student/index.html
 sidebar: student_sidebar
 ---
 
-You've heard people talking about it, you've seen flyers and blog posts on it and now you want to know more! So here we go...
+Google Summer of Code (GSoC) is a global, online program that welcomes new contributors into open source software communities. Open to students and open source beginners aged 18 and older, GSoC pairs contributors with experienced mentors who help them navigate the codebase, adopt best practices, and become active community members.
 
-Google Summer of Code (GSoC) is a global, online program designed to welcome new contributors into open source software communities. At its core, GSoC is about building lasting connections and empowering individuals—from students to open source beginners aged 18 and older—to become active community members. Experienced mentors guide GSoC Contributors every step of the way, helping them navigate the codebase, adopt best practices, and integrate seamlessly into the project. Beyond writing code and earning a stipend, the ultimate goal of the program is to foster deep community engagement: we aim to inspire contributors to remain active long-term, step into leadership roles, and eventually become project maintainers or creators of their own open source projects.
+Beyond writing code and earning a stipend, GSoC aims to foster lasting community engagement. The program inspires contributors to stay active long-term, step into leadership roles, and eventually become project maintainers or start their own open source projects. All code produced during GSoC is released under an open source license, so people around the world can use and benefit from what you build.
 
-Best of all, more source code is created and released for the use and benefit of all; all code produced as part of the program is released under an open source license. The fact that you get to write code that people from all over the world can use - how cool is that?
-
-Since 2005, GSoC has brought together 45,000 GSoC contributors and mentors from 155 countries. As of December 2026, over 1,000 open-source projects—ranging from operating systems and community services to security software—have participated as mentoring organizations. Successful participants widely report that GSoC enhanced their career prospects and made them better community members. Many alumni remain involved as mentors, guiding new contributors and sharing the rewards of open source development.
+Since 2005, GSoC has brought together 45,000 GSoC contributors and mentors from 155 countries. As of December 2026, over 1,000 open source projects—ranging from operating systems and community services to security software—have participated as mentoring organizations. Successful participants widely report that GSoC boosted their career prospects and made them better community members, and many alumni return as mentors to guide the next wave of contributors.
 
 ## Goals of the Program
 
-The GSoC program has several goals:
+GSoC aims to:
 
-* Inspire developers to begin participating in open source development.
-* Help open source projects identify and bring in new developers who remain long term in their communities.
-* Get more open source code written and released for the benefit of all.
-* Give new developers exposure to real-world software development (for example, distributed development and version control, software licensing issues, testing, and communication best practices).
+* Inspire developers to start participating in open source development.
+* Help open source projects attract and retain new long-term community members.
+* Get more open source code written and released for everyone's benefit.
+* Give new developers exposure to real-world software development—including distributed development, version control, software licensing, testing, and communication best practices.
 
 ## A Brief History of Google Summer of Code
 
-Google Summer of Code began in 2005 as a complex experiment with a simple goal: helping students find work related to their academic pursuits during their school holidays. In GSoC's first year, 40 projects and 400 students participated. By the conclusion of the 22nd Google Summer of Code in 2026, over 24,000 GSoC contributors from 123 countries have been accepted into the program. Best of all, most of the organizations participating over the past 22 years reported that the program helped them find new community members and active committers.
+Google Summer of Code began in 2005 as an experiment with a simple goal: helping students find coding work related to their studies during school holidays. In that first year, 40 projects and 400 students participated. By the end of the 22nd Google Summer of Code in 2026, over 24,000 GSoC contributors from 123 countries had been accepted into the program. Most organizations participating over those 22 years report that GSoC helped them find new community members and active committers.
 
-You can take a look at the appendix if you're interested in a more extensive history of the program.
+For a more detailed history of the program, see the appendix.

@@ -6,28 +6,34 @@ permalink: student/finding-the-right-project.html
 sidebar: student_sidebar
 ---
 
-Each organization will have a Project Ideas Page linked to from the official Google list of accepted organizations. Browse the list of project ideas for each of the organizations for which you are interested. The ideas should give you a clear sense of the range and depth of projects being targeted and the expectations in terms of prior experience and programming skills. In addition to the list of project ideas, many organizations encourage original ideas proposed by potential GSoC contributors.
+Every accepted organization links to a Project Ideas page from the official GSoC website. Browse the ideas listed by organizations that interest you to see the range and depth of projects they want, along with the prior experience and programming skills they expect. Many organizations also encourage prospective GSoC contributors to propose original project ideas.
 
 ## Shortlist
 
-There's a big sea of projects out there for GSoC. Start by compiling a list of potential project ideas that catch your interest. For each idea, take some time to carefully consider what is being proposed, how its scope might be better defined, and how it might fit in with the larger picture.
+With so many GSoC projects available, start by compiling a shortlist of ideas that catch your interest. For each idea, think carefully about what is being proposed, how its scope could be refined, and how it fits into the organization's broader goals.
 
 ## Ask questions
 
-Consider any questions you might have about the project, how it might be implemented, and what it would entail. Read the FAQs. If there's still anything unclear about the project and requirements, get your doubts cleared. Formulate your questions and suggestions regarding each idea into a clear and concise communication.
+Read the organization's FAQs and documentation first. Then note any remaining questions about the project's requirements, scope, or implementation, and send your questions and suggestions to the community in a clear, concise message.
 
 ## Evaluate your options
 
-Once you've researched the shortlisted projects and got your questions answered, re-evaluate your options before writing the proposal. Also think about whether the communities you're interested in match your needs, and if you'll have fun working with those people. Is there enough documentation and help available to get you started on the project? Given all the feedback, do you think you're really excited about the project and think that you can do a good job of it?
+Once you've researched your shortlisted projects and received answers, re-evaluate your options before writing a proposal. Ask yourself:
 
-## From Project Idea to Project Plan
+* Does this community match my needs, and would I enjoy working with these people?
+* Is there enough documentation and support available to help me get started?
+* Based on the feedback so far, am I genuinely excited about this project and confident I can do it well?
 
-You've narrowed down your search of organizations and projects, you've made first contact, and you've started communicating directly with potential mentors. Now it's time for the critical process of turning a project idea into a project plan.
+## From project idea to project plan
 
-In most cases, your potential mentor(s) will have lots of ideas and preconceptions about each project that were not included in its original description on the Project Ideas page. Discuss and research the project idea in as much detail as possible. You may even consider preparing mock-ups (illustrations, powerpoint, or websites) to help clarify your understanding and vision of the project. You will want to discuss the scope of the project idea, including which parts are critical versus optional for the program timeline. This process will directly feed into your application and ideally distinguish it from all the others. Just think about it: if you've helped clarify the project idea and contributed to an actual plan of action, it makes it an easy process for mentors to evaluate your proposal and give it a high ranking!
+Once you've narrowed down your organizations and projects, made first contact, and begun talking directly with potential mentors, it's time to turn a project idea into a concrete plan.
 
-**Pro Tip:** The earlier you apply, the better. Submitting your proposal early helps you get early feedback.
+Potential mentors usually have details and expectations in mind that weren't included on the Project Ideas page. Research and discuss the idea thoroughly with them—including which parts are critical versus optional for the GSoC timeline. You can even create mockups (such as illustrations, presentation slides, or web prototypes) to clarify your vision of the project.
 
-**Don't be that person**: Cutting and pasting an idea from the organization page and turning that in as your project's description is a big no-no. You'll be expected to research and submit your own ideas about how to accomplish the project your way, not just state the end result.
+This collaboration feeds directly into your application and helps it stand out. When you help clarify a project idea and shape a realistic action plan, it's much easier for mentors to evaluate your proposal and rank it highly.
 
-** Follow the organization's AI policy.** Almost all GSoC organizations forbid using AI tools for writing the proposal. Yes, they can tell if you used AI. Not following their instructions will usually mean your proposal will be ignored. 
+## Key tips
+
+* **Apply early:** Submitting your proposal early gives mentors time to give you feedback so you can strengthen it.
+* **Write your own plan:** Never copy and paste a description from an organization's Project Ideas page as your proposal. Mentors expect you to research the problem and propose your own approach to solving it, not just restate the end result.
+* **Follow the organization's AI policy:** Almost all GSoC organizations forbid using AI tools to write proposals—and reviewers can tell when you do. Ignoring an organization's instructions will usually mean your proposal is ignored.

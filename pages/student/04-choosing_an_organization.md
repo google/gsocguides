@@ -6,7 +6,7 @@ permalink: student/choosing-an-organization.html
 sidebar: student_sidebar
 ---
 
-You now have a pretty good sense of what GSoC is all about. You've got the time available to commit to a summer project (even if it's not summer where you live). And you're pretty sure you've got what it takes to contribute to an open source organization. Now, where do you start?  How do you choose a project/organization? The path to finding the right project or organization starts with knowing thyself...
+Now that you understand how GSoC works, know you have time to commit to a summer project (even if it isn't summer where you live), and feel ready to contribute, where do you start? Choosing the right organization begins with knowing yourself.
 
 "You can do much more than what your university rank says. [The] World is full of opportunities. Google Summer of Code is one such a opportunity to find an answer for, "Who am I?" "
 
@@ -14,7 +14,7 @@ Kapila Bogahapitiy, Network Time Protocol Project, GSoc Student 2009, 2010
 
 ## Who Am I?
 
-The very first requirement for a successful GSoC experience is finding a project/organization that interests you. Take a few minutes to consider the following questions. You can use the answers to these questions to search and filter through the organizations participating in GSoC.
+The first step to a successful GSoC experience is finding an organization that genuinely interests you. Take a few minutes to answer these questions, then use your answers to search and filter participating GSoC organizations:
 
 * What open source software do you use?
 * What are your professional interests?
@@ -24,6 +24,6 @@ The very first requirement for a successful GSoC experience is finding a project
 
 ## Who Are They?
 
-After the GSoC program is announced each year, a list of accepted organizations is published on the GSoC website (usually in February). Compile a list of organizations based on your answers above. The projects are also tagged with categories of programming language, platforms, topics and applications. Use the tags to filter organizations based on your skills and interests.
+Each year (usually in February), a list of accepted organizations is published on the GSoC website. Organizations are tagged by programming languages, platforms, topics, and applications—use these tags along with your answers above to build a shortlist.
 
-For each organization, take some time to learn more about what they do (i.e., Google them!). The organization's mission, its size and range of applications may all influence your interest in working with them. Realize that through GSoC you will be joining an open source community. Ideally, you'll find an organization that you are enthusiastic to be a part of for many years to come!
+Take time to research each organization on your list. Consider its mission, size, and range of projects to see what appeals to you. Through GSoC, you are joining an open source community—ideally, choose one you'll be excited to stay part of for years to come.
