@@ -6,7 +6,7 @@ permalink: student/am-i-good-enough.html
 sidebar: student_sidebar
 ---
 
-Do you have *some* programming experience and are comfortable in at least one or two programming languages? Then, yes, you are good enough! No, you don't need to be a Computer Science or IT major or have been coding for 5 years. Have work experience programming but spend your time studying philosophy? Yes, you are good enough to be a GSoC contributor!
+Do you have *some* programming experience and are comfortable in at least one or two programming languages? Then, yes, you are good enough! No, you don't need to be a Computer Science or IT major or have been coding for 5 years. Have experience programming but spend your time studying philosophy? Yes, you are good enough to be a GSoC contributor!
 
 "Although at first I was a little inexperienced in the world of mobile applications and a bit overwhelmed by the challenge, I can positively say that four months later I've gradually overcome all the obstacles. I had a great mentor, that's for sure!"
 
@@ -54,6 +54,6 @@ Every project has additional characteristics that they look for when selecting c
 
 **Pro Tip: Read the organization's requirements or skills they are looking for in potential GSoC Contributors**
 
-Be aware that some requirements are likely to be firm and you must meet those requirements for the organization to consider your application. For example, many organizations require potential GSoC contributors to submit pull requests as part of their application, or they require you to have a chat with someone in the community about your idea before submitting your proposal. More complicated projects will likely require familiarity with particular programming languages, processes or techniques. It is also possible some organizations may be looking for students who are earlier in their development, while other organizations may be looking for applicants more advanced in their skills.
+Be aware that some requirements are likely to be firm and you must meet those requirements for the organization to consider your application. For example, many organizations require potential GSoC contributors to have a chat with someone in the community about your idea before submitting your proposal or to do some sort of a technical task. More complicated projects will likely require familiarity with particular programming languages, processes or techniques. It is also possible some organizations may be looking for students who are earlier in their development, while other organizations may be looking for applicants more advanced in their skills.
 
 However, some of the requirements may be less stringent and could be things you can learn quickly, just be sure to mention that you are working on these skills, etc.
