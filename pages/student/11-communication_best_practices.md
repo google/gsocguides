@@ -10,6 +10,7 @@ One of the best things about GSoC is the group of individuals from diverse cultu
 
 Issues we see interested contributors do that will irritate your mentors and community very quickly (and likely result in you not being accepted into the org):
 
+* Never submit pull requests without first reading the org's Contributor Guidance instructions which likely ask you to introduce yourself to the community before ever submitting a pull request.
 * Never address a person with a gendered title (Sir, Mam, etc. unless the person has indicated that a certain title is acceptable). The best thing to do is just say 'Mentors', especially during the application period of the program when you may not know mentor's specific displaynames yet.
 * Never assume a person's gender based on display name, profile pic, etc.
 * Never reach out to mentors during the application period via social media like LinkedIn, etc. to get them to answer your questions if they haven't responded in a couple of days.
