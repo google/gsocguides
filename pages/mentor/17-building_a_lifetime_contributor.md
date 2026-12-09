@@ -6,26 +6,24 @@ permalink: mentor/building-a-lifetime-contributor.html
 sidebar: mentor_sidebar
 ---
 
-The work of transforming your GSoC contributors into lifetime contributors begins on the first day. Actually, it begins even earlier with the preparation of your development community for GSoC contributor participation and inclusion. In as many ways as possible, you should aim to make the GSoC contributors full members of their community by the end of the program. Actively encourage GSoC contributors to attend community meetings and retreats. Highlight their work within your community. Part of being a mentor is being a cheerleader. 
+Turning GSoC contributors into lifetime contributors starts on day one—or even earlier, when you prepare your community to welcome and include them. Aim to make your GSoC contributors full community members by the end of the program: invite them to meetings and retreats, highlight their work, and cheer them on.
 
-Having a GSoC contributor become a maintainer or a mentor in your community is the ultimate goal of GSoC.
+Having a GSoC contributor grow into a maintainer or future mentor is the ultimate goal of GSoC.
 
-**Say "thank you" often**: People like to be thanked for their contributions--publicly and privately. Creating an environment of appreciation makes GSoC contributors want to keep contributing.
+## Ways to Keep Contributors Engaged
 
-**Be gentle with criticism**: Remember that you are cultivating a long-time contributor.  Positive, constructive comments are the most useful as well as the most pleasant to receive.
+* **Say "thank you" often**: People love being thanked for their work—both publicly and privately. A culture of appreciation makes contributors want to stay.
+* **Be gentle with criticism**: Remember you are cultivating a long-term contributor. Positive, constructive feedback is both more useful and much better received.
+* **Be honest about your community**: Don't hide your community's realities or create an artificial bubble around your GSoC contributor. Maintaining that bubble takes huge effort, and when it inevitably bursts, they'll feel disillusioned.
+* **Give credit where it's due**: Open source runs on a "reputation economy." Maintain a `CREDITS` file in your repository, name contributors in release notes, and recognize their work on mailing lists or blog posts. Announce major project milestones publicly to your community.
+* **Encourage conference talks**: Suggest that GSoC contributors present their work at open source conferences. Offer to co-present or help design their talk, and provide travel support if your organization can. Make introductions to people working in areas that interest them—or people they'd be excited to meet.
+* **Support professional development**: When appropriate, offer written recommendations, career advice, job search tips, or referrals—these can be invaluable to a GSoC contributor.
+* **Invite them to retreats and hackfests**: If your organization hosts a retreat or hackfest, invite your GSoC contributors and integrate them just like any other community member.
 
-**Don't airbrush your community**: If you want a GSoC contributor to stick around, you might as well make the experience as realistic as possible. Creating a bubble for the GSoC contributor takes a lot of effort. When it inevitably bursts, they will be disillusioned.
+## Stay in Contact
 
-**Credit where due**: Open source has something of a "reputation economy". Create a "CREDITS" file in your code repository dedicated to identifying those people who have contributed to your project, and make sure that they are mentioned by name in the release notes. As these contributions are credited, mention this publicly on a mailing list or in a blog post. Remember to also acknowledge contributions in public: when your GSoC contributor completes important project milestones, announce their successes to your development community.
+Open source communities thrive on personal connections, and many contributors become friends who share more than just code. During GSoC, however, mentoring is a leadership role—so when in doubt, err on the side of professionalism, no matter how informal your community is.
 
-**Solicit talks at conferences**: Recommend that GSoC contributors present their work at open source conferences. If you can, offer to co-present with them and help with designing their talks. If your organization can offer travel support for the GSoC contributor, this is quite helpful.  If you know people who do work that your GSoC contributor is interested in, or that your student would be impressed to be introduced to, take the time to make introductions.
+Communicate early and often! Send occasional emails to check in, share an interesting link, or pass along a photo. Platforms like GitHub and other social networks can help you stay connected with little effort, though you shouldn't feel pressured to join any new service. Voice calls (VoIP or phone) are also valuable—studies of open source communications show they are used surprisingly often and create a warm, personal connection.
 
-**Professional development**: If appropriate, offer written professional recommendations to GSoC contributors. Your help in career advice, job searches or referrals can be invaluable for a GSoC contributor.
-
-**Retreats and hackfests**: If your organization is having a retreat or hosting a hackfest, invite your GSoC contributors along! Find ways of integrating them into your group the same way you would any other contributor.
-
-**Stay in contact**: Open source organizations typically sustain themselves through the personal connections developers have to each other. Many contributors consider each other friends, and communicate non-technical information to each other. Remember though, that during GSoC the mentor and GSoC contributor relationship requires the mentor to be a leader, so when in doubt err on the side of communicating professionally--no matter how informal the tone of your overall community.
-
-Communicate early and communicate often! Try sending periodic emails to check in, pass on an interesting link or share a photo. Social networks can be useful for maintaining contact without a lot of overhead. Examples include: Identi.ca, Flickr, and GitHub. Use what works for you, and don't feel pressured to get involved with a social network.  The telephone is also a valuable resource; studies of open source communications have shown that VOIP technology is used with surprising frequency in open source projects, and it is a very personal and friendly form of communication.
-
-**Don't Be That Person**: Be socially and culturally sensitive. If you and your GSoC contributor don't share the same cultural background, ask respectful questions so you get to know about the similarities and differences a bit more. Also, make sure to maintain appropriate boundaries in your communications. For example, a GSoC contributor calling in the middle of the night to ask for relationship advice is not a pleasant situation for anyone; leave those conversations for their friends.
+**Don't Be That Person**: Be socially and culturally sensitive. If you and your GSoC contributor come from different cultural backgrounds, ask respectful questions to understand each other better. At the same time, maintain healthy boundaries: getting a late-night call asking for relationship advice isn't pleasant for anyone—leave those conversations for their friends.

@@ -6,52 +6,50 @@ permalink: mentor/upstream-integration.html
 sidebar: mentor_sidebar
 ---
 
-Every project wants to get useful code. And once you get that code, you'd love to be able to commit it to your project and make use of it! The following are some helpful hints on making that process easier on both the students and the committers to your project.
+Every project wants useful code—and once you have it, you want to merge it smoothly into your codebase. These guidelines make upstream integration easier for both GSoC contributors and your project's committers.
 
-**Note**: We use the term 'committer' throughout this section to mean the person or people responsible for adding or merging code to your organization's authoritative source code repository. Terminology and source control methods vary so widely, that it was difficult to choose a single term. Committer seemed to cover the widest variety of situations.
+**Note**: In this section, "committer" refers to anyone authorized to add or merge code into your organization's official repository. Because terminology and source-control workflows vary widely, "committer" covers the broadest range of projects.
 
 ## Recruit Committers Early
 
-Typically, one or more committers to your project will be involved in GSoC. For very large projects, it can be helpful to alert all committers to upcoming GSoC contributor submissions. You can ask for them to be a second reviewer on patches from GSoC contributors, or simply keep them informed of your GSoC contributor's work schedule. This helps them know approximately when to expect code submissions.
+Usually, one or more committers are already involved in GSoC. On large projects, let all committers know about upcoming GSoC submissions—ask if they can serve as second reviewers, or share your contributor's schedule so they know roughly when to expect code.
 
-## Get The Code
+## Commit Code Early
 
-It's best if you can get the code committed to your project's repository as early as possible. Whether you commit this to your project's equivalent of HEAD, to a development branch or a feature-specific branch, getting a GSoC contributor's code into a publicly available and canonical location early is a good thing.
+Commit your GSoC contributor's code to your project's repository as early as possible—whether to your main branch, a development branch, or a feature branch. Getting work into a public, official location early has major benefits.
 
-Even if your organization is unwilling to have GSoC contributor code drop directly into a released or releasable version of the org's project, it is a good idea to make sure that it is captured by the organization somehow. This ensures that you and your organization has a backup copy of the GSoC contributor's work. Getting the GSoC contributor's code into an unstable version or feature branch at the start of GSoC ensures that everything of value will be captured, decreases the eventual integration burden, and provides a better mechanism for community review of GSoC contributor code.
+Even if your organization cannot merge GSoC code directly into a release branch, capture it in an unstable or feature branch from the start. That ensures you and your organization have a backup copy, captures valuable work early, reduces final integration effort, and makes community code review much easier.
 
 ## Dividing Up Patches
 
-Many organizations take GSoC contributor code submissions in the form of patches.  It is considered best practice to keep patches confined to a single feature at a time. Sometimes this is not possible, but encouraging GSoC contributors to submit their changes as they are working is always better than a massive "patch bomb" at the end of the program.
+Many organizations accept code as patches or pull requests. Keep each submission focused on a single feature whenever possible. Submitting incremental changes throughout the project is always better than a massive "patch bomb" at the end.
 
-You can help your GSoC contributor by talking with them about how to divide their code into reasonable submissions to the project. This should include setting time-based milestones, grouping certain features and implementation details together and requiring that tests or specifications be written first. Using pseudocode, rapid prototyping and iterative design methodologies can be helpful in structuring your GSoC contributor's work and keeping you in the loop.
+Help your GSoC contributor split their work into manageable submissions by setting time-based milestones, grouping related features and details, and requiring tests or specifications upfront. Pseudocode, rapid prototyping, and iterative design also help structure their work and keep you in the loop.
 
-Be sure to set aside some time to teach your GSoC contributors how to use your revision control system, and especially its code merge tools, during the bonding period. This is both for their benefit and to save your time. If the GSoC contributor already knows how to test merging their changes before submitting them, it is far more likely that less time will be spent fixing patches which don't apply.
+During the community bonding period, teach your contributor how to use your version control system—especially its merge tools. When contributors know how to test-merge their own changes before submitting, you'll spend far less time fixing patches that fail to apply.
 
 ## Patch Review
 
-Make review of submitted patches an explicit task. By doing so, you make it easier to hand some or all of the review off to another member of your community. This kind of delegation makes the GSoC contributor more a part of your development community, and reduces the overall work that is required from you.
+Make reviewing submitted patches an explicit task. That makes it easier to delegate some or all reviews to other community members, which helps integrate your GSoC contributor into the community and reduces your workload.
 
-Ultimately, you'll be responsible for understanding and performing a final review of the code for the GSoC contributor's GSoC evaluation. However, there's nothing wrong with bringing other people into the process.
+While you remain responsible for understanding the code and doing the final review for GSoC evaluations, involving other community reviewers is strongly encouraged.
 
-Some projects have a documented review process. A good example is on the [PostgreSQL Developers Wiki](http://wiki.postgresql.org/wiki/Reviewing_a_Patch), some of which was used as a reference for this section.
+Some projects document their review guidelines—for example, the [PostgreSQL Developers Wiki](http://wiki.postgresql.org/wiki/Reviewing_a_Patch), which served as a reference for this section.
 
-Many people feel that they're not qualified to do a full review of a patch. But review includes many different tasks, and even if you can't do all of them, a reviewer can help your organization by taking on some or all of pre-commit tasks.
+Many community members hesitate to review patches because they feel unqualified to do a complete review. However, review involves many distinct tasks, and anyone who can apply a patch and try out the new feature can handle useful pre-commit checks.
 
-If you can apply a patch and you can use the new feature, you're already qualified to start reviewing it.
-
-A reviewer does not need to guarantee some level of quality, but they do need to report any problems they find. The review is done if you think the patch is ready for in-depth review from a committer. See this patch review at <http://archives.postgresql.org/pgsql-hackers/2009-07/msg01103.php> as one example of the output a thorough review might produce. Reviews for other patches might, of course, contain different sections or for that matter, look completely different.
+A reviewer doesn't need to guarantee perfection—just report any problems they find and indicate when the patch looks ready for an in-depth committer review. For an example of a thorough review, see <http://archives.postgresql.org/pgsql-hackers/2009-07/msg01103.php>. Reviews for other projects may cover different areas or follow a different format.
 
 Questions a patch reviewer might ask include:
 
-* Does it include reasonable tests, necessary documentation, an overview of features, etc?
-* Does the patch actually implement what the author intends and work as advertised?
-* Does it follow a relevant specification, RFC or the community-agreed behavior?
-* Are there corner cases or failure situations the author has failed to consider?
-* Does the patch slow down simple tests or other features?
-* Does it follow the project coding guidelines? For an example, see <http://postgresql.org/docs/current/source.html>
-* Will it work on all supported operating system and hardware platforms?
-* Are the comments sufficient and accurate? Are there any comments at all?
+* Does it include reasonable tests, necessary documentation, and a feature overview?
+* Does it actually implement what the author intended and work as advertised?
+* Does it follow relevant specifications, RFCs, or community-agreed behavior?
+* Are there edge cases or failure modes the author missed?
+* Does it slow down simple tests or other features?
+* Does it follow the project's coding guidelines? (For an example, see <http://postgresql.org/docs/current/source.html>.)
+* Does it work across all supported operating systems and hardware platforms?
+* Are the comments accurate and sufficient—or missing altogether?
 * Does it produce compiler warnings?
 * Can you make it crash?
-* Is everything done in a way that fits together coherently with other features/modules?
+* Does it fit coherently with existing features and modules?
