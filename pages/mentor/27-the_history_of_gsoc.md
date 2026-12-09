@@ -6,18 +6,25 @@ permalink: mentor/the-history-of-gsoc.html
 sidebar: mentor_sidebar
 ---
 
-Google Summer of Code began in 2005 as a complex experiment with a simple goal: helping students find work related to their academic pursuits during their school holidays. Larry Page, one of Google’s co-founders, was pondering the age-old problem of scholastic backsliding: students work hard and learn a great deal during the academic year, but without the right employment opportunities or other pursuits outside of school, technical skills atrophy rather than get honed and expanded. Larry wanted Google to help solve this problem.
+## Origins
 
-The obvious solutions failed on geographical grounds. If a student wasn’t in the optimal location, obtaining a useful internship could be difficult if not impossible. Finances were also a problem; many internships are low paying or entirely unpaid, making it difficult for students to take the right job while still paying the bills. Finally, even if a job was available in a technical field, it would not necessarily introduce a student to the broad set of skills required to do software development well. For example, creating a website for a local non-profit requires technical skill and would no doubt be personally gratifying, but wouldn’t necessarily require using an IDE, checking into source control, or creating tests.
+Google Summer of Code began in 2005 as an ambitious experiment with a simple goal: helping students find work related to their academic studies during school holidays. Google co-founder Larry Page was thinking about scholastic backsliding—students work hard and learn a lot during the academic year, but without relevant jobs or projects over break, their technical skills can fade instead of grow. He wanted Google to help change that.
 
-The perfect answer came from encouraging students to participate in open source projects. Open source development occurs online, both solving the geography problem and giving students the chance to work in a globally distributed team. Working on an open source project provides exposure to the entire software development process and tool chain. Students could enjoy the added benefit of having a body of reference work available to future employers or committees. Even better, students would get the chance to work on a code base under active development rather than a lab project or other single use assignment.
+Obvious solutions fell short for three reasons:
 
-A cash stipend from Google allowed students to focus on their development work rather than getting a job unrelated to their academic pursuits. The final part of the puzzle was finding projects who were excited to find new contributors and to provide helpers to get these new folks up to speed both technically and socially. The first year 40 projects participated; 400 students began the experiment.
+* **Geography:** Students outside major tech hubs often struggled to find good internships.
+* **Finances:** Many internships were low-paying or unpaid, making it hard for students to take relevant work while paying their bills.
+* **Scope:** Even technical jobs did not always teach full software development practices. Building a website for a local nonprofit, for example, takes skill and feels rewarding, yet it may not require using an IDE, checking code into version control, or writing tests.
 
-In 2021, the seventeenth Google Summer of Code wrapped up with more than 94% of the 1198 student participants in the program successfully completing the program. Best of all, most of the organizations participating over the past seventeen years reported that the program helped them find new community members and active committers. 99% of 2021 students said they planned to continue to contribute to open source post-GSoC.
+Encouraging students to join open source projects solved all three problems. Because open source happens online, students anywhere could collaborate on globally distributed teams. They gained hands-on experience with the full development process and toolchain, built a public portfolio for future employers or academic committees, and worked on active codebases rather than single-use class assignments.
 
-In 2022, we are opening the program to non-student developers as well and we are excited to see what great things our new GSoC contributors will do with our open source organizations. We also have multiple size project options available for folks, with the understanding not everyone can dedicate 350 hours to an open source project during GSoC so there will also be 175 hour projects available for GSoC contributors to work on in 2022. The final update to the program is more flexibility around the schedule for a GSoC contributor project. Instead of everyone having to complete the project in 12 weeks, GSoC contributors and their mentors can decide to extend the end date of their project to better fit the GSoC contributor’s commitments for the summer. We look forward to these updates helping even more people excited to learn about open source under the guidance of dedicated mentors participate in GSoC.
+A cash stipend from Google let students focus on coding instead of taking unrelated jobs. The final piece was partnering with open source projects eager to welcome new contributors and mentor them both technically and socially. In that first year, 40 projects and 400 students launched the experiment.
 
-[Past participants](https://summerofcode.withgoogle.com/archive)
-and [statistics](https://developers.google.com/open-source/gsoc/resources/stats)
-are tracked available on the program website.
+## Program Milestones
+
+* **2021 (17th year):** More than 94% of the 1,198 student participants completed the program, and 99% planned to continue contributing to open source afterward. Most organizations participating over those 17 years reported gaining new community members and active committers.
+* **2022:** GSoC expanded beyond students to welcome non-student developers as GSoC contributors. Recognizing that not everyone can commit 350 hours, the program added 175-hour projects alongside 350-hour ones. It also introduced flexible timelines, allowing mentors and contributors to extend projects beyond the standard 12 weeks (up to 22 weeks) to fit personal commitments.
+* **2024 (20th year):** GSoC celebrated 20 years and added small (~90-hour) projects on a standard 8-week schedule, giving contributors a choice of small (90-hour), medium (175-hour), or large (350-hour) projects.
+* **2027:** GSoC is placing renewed emphasis on active community involvement—recognizing that the program is about much more than code—to sustain a healthy open source ecosystem and develop long-term committers and maintainers.
+
+[Past participants](https://summerofcode.withgoogle.com/archive) and [statistics](https://developers.google.com/open-source/gsoc/resources/stats) are available on the program website.
