@@ -6,12 +6,18 @@ permalink: mentor/student-mentor-facilitation.html
 sidebar: mentor_sidebar
 ---
 
-The key to a successful GSoC experience is good communication. It is both a challenge and an opportunity. You are often dealing with GSoC contributors who have never participated in open source or collaborative development. Your mentors may be volunteering time they don't have. Neither may have worked across the time and cultural spans commonly found in GSoC.
+Good communication is the key to a successful GSoC experience—and it is both a challenge and an opportunity. Many GSoC contributors are new to open source and collaborative development, many mentors are volunteering scarce time, and neither side may have worked across GSoC's wide time zone and cultural differences before.
 
-It is up to the org admin to stress communication strategies and expectations for both GSoC contributors and mentors.
+## Set Communication Foundations Early
 
-* Make sure your mentors set expectations for time commitment, meetings, reports and code check-ins, and that these have been clearly communicated (if not collaboratively developed) with their GSoC contributors.
-* Make sure both mentors and GSoC contributors have established more than one channel of communication with each other.
-* Create internal contact groups for all your mentors and all your GSoC contributors. Use these email lists for general statements and advice regarding who should be doing what and when, and for asking, "Do you know where your GSoC contributor [or mentor] is?"
+As an org admin, set clear communication expectations for both contributors and mentors:
 
-The number one reason why projects fail is poor communication. It is often the first sign of a project in trouble. Poor communication may originate as much with the mentor as with the GSoC contributor.  A big part of your role as org admin is to lay out guidelines and advice at the start of the program, and then to keep track of progress. The org admin should be aware of communication problems early on. The only way to make sure you know what's going on is to periodically check-in with individual GSoC contributors and mentors. The week before evaluations is a good time to make contact and ensure there are no surprises coming.  You should also stress to your mentors and GSoC contributors that they should contact you whenever there is a communication breakdown.
+* **Confirm project expectations.** Make sure mentors define expectations for time commitments, meetings, progress reports, and code check-ins—and communicate them clearly to (or develop them collaboratively with) their contributors.
+* **Set up backup channels.** Ensure every mentor and contributor pair has more than one way to reach each other.
+* **Create group contact lists.** Maintain internal mailing lists or chat groups for all mentors and all contributors. Use them for general updates, deadline reminders, and quick check-ins (such as, "Do you know where your GSoC contributor [or mentor] is?").
+
+## Catch Communication Problems Early
+
+Poor communication is the #1 reason GSoC projects fail and often the first sign of trouble—and it can originate with the mentor just as easily as with the contributor.
+
+Set guidelines at the start of the program, track progress, and periodically check in individually with both contributors and mentors. The week before evaluations is an ideal time to reach out and make sure there are no surprises. Also remind mentors and contributors to contact you immediately whenever communication breaks down.
