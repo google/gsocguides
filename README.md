@@ -55,10 +55,14 @@ Don't forget to rebuild the docker image!
 
 ## Run Markdownlint locally
 
+From the repository root, run the lint target (requires Node.js and npm):
+
 ```shell
-npm install markdownlint-cli
-./node_modules/.bin/markdownlint  pages
+make lint
 ```
+
+This uses the repository's `.markdownlint-cli2.yaml` configuration to check
+Markdown files, including those outside `pages/`.
 
 ## Want to contribute?
 
